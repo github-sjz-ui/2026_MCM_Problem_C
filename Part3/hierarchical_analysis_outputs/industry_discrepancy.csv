@@ -1,0 +1,21 @@
+celebrity_industry,mean_diff,count
+Producer,0.896,11
+Social Media Personality,0.558,69
+Conservationist,0.43,11
+Social media personality,0.209,11
+Model,0.164,73
+Musician,0.145,10
+Singer/Rapper,0.093,387
+Actor/Actress,0.04,872
+Athlete,-0.022,603
+TV Personality,-0.031,450
+Racing Driver,-0.132,32
+Sports Broadcaster,-0.175,11
+News Anchor,-0.286,17
+Military,-0.417,11
+Motivational Speaker,-0.509,10
+Entrepreneur,-0.577,18
+Comedian,-0.581,63
+Radio Personality,-0.666,17
+Fitness Instructor,-0.925,10
+Politician,-1.227,11

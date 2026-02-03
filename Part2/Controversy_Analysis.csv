@@ -1,0 +1,1622 @@
+season,week,mode,celebrity_name,judge_total,vote_share_hat,is_eliminated_observed,is_eliminated_pred,rank_judge,rank_fan,rank_diff,Controversy_Type,Is_Key_Season
+1,1,rank_early,Kelly Monaco,13.0,0.1666666666666666,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+1,1,rank_early,Evander Holyfield,18.0,0.1666666666666666,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+1,1,rank_early,Trista Sutter,18.0,0.1666666666666666,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+1,2,rank_early,John O'Hurley,26.0,0.0641593587594698,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+1,2,rank_early,Kelly Monaco,17.0,0.333228734162069,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+1,2,rank_early,Evander Holyfield,14.0,0.3351437902323991,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+1,3,rank_early,Kelly Monaco,21.0,0.2680721742263339,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+1,3,rank_early,Rachel Hunter,26.0,0.1950058151363835,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+1,4,rank_early,Joey McIntyre,20.0,0.4501049499334093,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+2,1,rank_early,Tatum O'Neal,23.0,0.0087577943500159,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),True
+2,1,rank_early,George Hamilton,18.0,0.0825551836813944,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),True
+2,1,rank_early,Stacy Keibler,22.0,0.0203255155671363,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),True
+2,1,rank_early,Jerry Rice,21.0,0.3823862463901574,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+2,1,rank_early,Master P,12.0,0.1399502039445676,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),True
+2,2,rank_early,George Hamilton,22.0,0.1939765998351908,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),True
+2,2,rank_early,Stacy Keibler,29.0,0.0153496688404585,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),True
+2,2,rank_early,Jerry Rice,23.0,0.0117490280463595,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),True
+2,2,rank_early,Master P,16.0,0.1707646453802585,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),True
+2,2,rank_early,Drew Lachey,27.0,0.0656390408779657,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),True
+2,3,rank_early,Stacy Keibler,27.0,0.0343007875682619,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),True
+2,3,rank_early,Jerry Rice,19.0,0.4215676797997633,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),True
+2,3,rank_early,Giselle Fernandez,22.0,0.0120510099160567,1,1,5.0,8.0,-3.0,Judge Favorite (Low Fan),True
+2,3,rank_early,Master P,14.0,0.2006404498757461,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),True
+2,3,rank_early,Drew Lachey,27.0,0.0609748171866459,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),True
+2,4,rank_early,Stacy Keibler,26.0,0.0935584366424236,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),True
+2,5,rank_early,George Hamilton,24.0,0.286512326943218,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+2,5,rank_early,Jerry Rice,23.0,0.1934178036098642,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),True
+2,6,rank_early,Jerry Rice,23.0,0.4195538920956126,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+2,6,rank_early,Drew Lachey,30.0,0.1443095953844967,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),True
+2,7,rank_early,Jerry Rice,20.5,0.6518998503740866,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+2,8,rank_early,Jerry Rice,26.666600000000003,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),True
+3,1,percent,Harry Hamlin,17.0,0.1038808201269437,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+3,1,percent,Vivica A. Fox,22.0,0.1028167533518367,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+3,1,percent,Mario Lopez,26.0,0.1029283445026438,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+3,1,percent,Shanna Moakler,18.0,0.1034815531670476,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+3,1,percent,Willa Ford,22.0,0.1031739657352672,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+3,1,percent,Jerry Springer,16.0,0.1033087001520933,0,0,9.0,5.0,4.0,Fan Favorite (Low Judge),False
+3,2,percent,Harry Hamlin,21.0,0.1159269641927127,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+3,2,percent,Monique Coleman,26.0,0.114990596600883,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+3,2,percent,Joey Lawrence,29.0,0.1148420278182751,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+3,2,percent,Mario Lopez,21.0,0.1154619514856565,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+3,2,percent,Emmitt Smith,24.0,0.1151473560761039,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+3,2,percent,Shanna Moakler,22.0,0.0761815933431758,1,1,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+3,2,percent,Jerry Springer,19.0,0.1157225741963903,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),False
+3,3,percent,Harry Hamlin,22.0,0.082364384552011,1,1,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+3,3,percent,Vivica A. Fox,27.0,0.1301438561919469,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+3,3,percent,Monique Coleman,27.0,0.1304136270236378,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+3,3,percent,Emmitt Smith,19.0,0.1320698995484958,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+3,3,percent,Jerry Springer,21.0,0.1312394713740737,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+3,4,percent,Vivica A. Fox,24.0,0.0914492239462504,1,1,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+3,4,percent,Mario Lopez,29.0,0.1506860629715167,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+3,4,percent,Jerry Springer,22.0,0.1525115694352816,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+3,5,percent,Monique Coleman,27.0,0.1793009120535377,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+3,5,percent,Joey Lawrence,25.0,0.1804296903164618,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+3,5,percent,Mario Lopez,27.0,0.179014036891648,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+3,5,percent,Willa Ford,27.0,0.100742622716614,1,1,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+3,5,percent,Jerry Springer,24.0,0.1801358857130215,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+3,6,percent,Monique Coleman,23.0,0.2,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+3,6,percent,Jerry Springer,18.0,0.2,0,1,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+3,7,percent,Monique Coleman,27.0,0.2212860001300333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+3,7,percent,Emmitt Smith,28.5,0.2201684540366263,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+3,9,percent,Mario Lopez,29.5,0.4139741853643049,0,0,1.0,1.0,0.0,Judge Favorite (Low Fan),False
+3,9,percent,Emmitt Smith,29.5,0.412154275442931,0,0,1.0,2.0,-1.0,Judge Favorite (Low Fan),False
+3,10,percent,Emmitt Smith,29.666600000000003,0.7197644342580426,0,0,1.0,1.0,0.0,Judge Favorite (Low Fan),False
+4,1,percent,John Ratzenberger,17.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),True
+4,1,percent,Clyde Drexler,16.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),True
+4,1,percent,Shandi Finnessey,19.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+4,1,percent,Paulina Porizkova,19.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+4,1,percent,Heather Mills,18.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),True
+4,1,percent,Billy Ray Cyrus,13.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),True
+4,1,percent,Leeza Gibbons,15.0,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),True
+4,2,percent,John Ratzenberger,21.0,0.0937488694617067,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),True
+4,2,percent,Clyde Drexler,18.0,0.0938969285606329,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),True
+4,2,percent,Laila Ali,27.0,0.0933632274013785,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),True
+4,2,percent,Apolo Anton Ohno,26.0,0.0931704727252706,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),True
+4,2,percent,Shandi Finnessey,20.0,0.0935698442433084,0,0,10.0,4.0,6.0,Fan Favorite (Low Judge),True
+4,2,percent,Paulina Porizkova,21.0,0.0651584526147551,1,1,6.0,11.0,-5.0,Judge Favorite (Low Fan),True
+4,2,percent,Heather Mills,24.0,0.0934298552447347,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),True
+4,2,percent,Joey Fatone,24.0,0.0932112949820736,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),True
+4,2,percent,Leeza Gibbons,21.0,0.0935990893264852,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),True
+4,3,percent,John Ratzenberger,20.0,0.1035126761200628,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),True
+4,3,percent,Ian Ziering,24.0,0.1032167786008276,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),True
+4,3,percent,Clyde Drexler,16.0,0.1037950142619721,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),True
+4,3,percent,Laila Ali,21.0,0.102737973768193,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),True
+4,3,percent,Shandi Finnessey,21.0,0.0703771651628715,1,1,6.0,10.0,-4.0,Judge Favorite (Low Fan),True
+4,3,percent,Heather Mills,24.0,0.1030245691469376,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),True
+4,3,percent,Billy Ray Cyrus,21.0,0.1035562614921128,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),True
+4,3,percent,Joey Fatone,24.0,0.1030183420146519,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),True
+4,4,percent,John Ratzenberger,16.0,0.1162800653468939,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),True
+4,4,percent,Clyde Drexler,15.0,0.1162279966037302,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),True
+4,4,percent,Heather Mills,23.0,0.1151600129037803,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),True
+4,4,percent,Joey Fatone,28.0,0.1144249483916499,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),True
+4,5,percent,John Ratzenberger,18.0,0.1313110519130516,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),True
+4,5,percent,Laila Ali,28.0,0.1297538355564222,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),True
+4,5,percent,Apolo Anton Ohno,30.0,0.1300381371383551,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),True
+4,5,percent,Billy Ray Cyrus,17.0,0.1323443885624172,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),True
+4,6,percent,John Ratzenberger,19.0,0.1523790239968581,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),True
+4,6,percent,Laila Ali,28.0,0.149994178853324,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),True
+4,6,percent,Apolo Anton Ohno,28.0,0.1505360735948201,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),True
+4,6,percent,Billy Ray Cyrus,21.0,0.1528307933889406,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),True
+4,7,percent,Laila Ali,29.5,0.1784740990225427,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),True
+4,7,percent,Billy Ray Cyrus,19.0,0.1828829134504741,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),True
+4,8,percent,Ian Ziering,23.5,0.2238777182659036,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+4,8,percent,Apolo Anton Ohno,29.0,0.2178253503241524,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),True
+4,10,percent,Laila Ali,28.333200000000005,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),True
+5,1,percent,Jane Seymour,24.0,0.0848951527643097,0,0,3.0,11.0,-8.0,Judge Favorite (Low Fan),False
+5,1,percent,Sabrina Bryan,26.0,0.0851070024011016,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+5,1,percent,Albert Reed,21.0,0.0857407563092766,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+5,1,percent,Marie Osmond,21.0,0.0856418739206948,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+5,2,percent,Sabrina Bryan,26.0,0.0930163744648396,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),False
+5,2,percent,Albert Reed,21.0,0.0653066368548681,1,1,5.0,11.0,-6.0,Judge Favorite (Low Fan),False
+5,2,percent,Helio Castroneves,27.0,0.0931633843847551,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+5,2,percent,Wayne Newton,15.0,0.093615971235917,0,0,11.0,3.0,8.0,Fan Favorite (Low Judge),False
+5,2,percent,Marie Osmond,24.0,0.0931982030966789,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+5,2,percent,Mark Cuban,18.0,0.0942323491997825,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+5,3,percent,Jane Seymour,27.0,0.1033488860634706,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+5,3,percent,Jennie Garth,26.0,0.1027967424912232,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+5,3,percent,Floyd Mayweather Jr. ,21.0,0.1034661644965042,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+5,3,percent,Mel B,27.0,0.1025589548230151,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+5,3,percent,Marie Osmond,26.0,0.1026980467677956,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+5,3,percent,Mark Cuban,20.0,0.1042182179345218,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+5,4,percent,Cameron Mathison,27.0,0.1154018387973538,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+5,4,percent,Jane Seymour,26.0,0.115167003307286,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+5,4,percent,Sabrina Bryan,30.0,0.1153734217202005,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+5,4,percent,Marie Osmond,26.0,0.1157536229059991,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+5,4,percent,Mark Cuban,22.0,0.1159899187719183,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+5,5,percent,Jane Seymour,26.0,0.1305659867406511,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+5,5,percent,Mel B,29.0,0.1303607615988546,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+5,5,percent,Marie Osmond,21.0,0.1320074492467802,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+5,6,percent,Jane Seymour,22.0,0.1523922971809418,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+5,6,percent,Sabrina Bryan,25.0,0.0906856313686779,1,1,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+5,6,percent,Jennie Garth,27.0,0.1507448380478568,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+5,6,percent,Helio Castroneves,28.0,0.1510671507111868,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+5,6,percent,Mel B,30.0,0.1513516267209641,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+5,6,percent,Marie Osmond,23.0,0.151724910667885,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+5,7,percent,Cameron Mathison,25.5,0.1804605978285188,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+5,7,percent,Jennie Garth,26.5,0.1789293880204918,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+5,7,percent,Mel B,27.0,0.1792359616635805,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+5,8,percent,Helio Castroneves,28.5,0.2190618536759561,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+5,8,percent,Marie Osmond,24.5,0.2232469630016608,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+5,9,percent,Marie Osmond,28.0,0.2898462730104154,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+5,10,percent,Marie Osmond,23.0,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+6,1,percent,Cristian de la Fuente,21.0,0.0833333333333333,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+6,1,percent,Steve Guttenberg,18.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+6,1,percent,Marlee Matlin,22.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+6,1,percent,Shannon Elizabeth,21.0,0.0833333333333333,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+6,1,percent,Marissa Jaret Winokur,18.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+6,1,percent,Jason Taylor,22.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+6,1,percent,Monica Seles,15.0,0.0833333333333333,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+6,1,percent,Penn Jillette,16.0,0.0833333333333333,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+6,1,percent,Adam Carolla,15.0,0.0833333333333333,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+6,2,percent,Cristian de la Fuente,20.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+6,2,percent,Steve Guttenberg,16.0,0.0833333333333333,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+6,2,percent,Priscilla Presley,21.0,0.0833333333333333,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+6,2,percent,Marlee Matlin,24.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+6,2,percent,Shannon Elizabeth,24.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+6,2,percent,Marissa Jaret Winokur,21.0,0.0833333333333333,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+6,2,percent,Monica Seles,15.0,0.0833333333333333,0,1,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+6,2,percent,Penn Jillette,17.0,0.0833333333333333,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+6,2,percent,Adam Carolla,19.0,0.0833333333333333,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+6,3,percent,Cristian de la Fuente,25.0,0.1030525529695944,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+6,3,percent,Steve Guttenberg,21.0,0.0702191212636001,1,1,6.0,10.0,-4.0,Judge Favorite (Low Fan),False
+6,3,percent,Marlee Matlin,21.0,0.1037687136825944,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+6,3,percent,Shannon Elizabeth,24.0,0.1030170415561105,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+6,3,percent,Marissa Jaret Winokur,19.0,0.1042003040076889,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+6,3,percent,Jason Taylor,23.0,0.1029562418581845,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+6,3,percent,Kristi Yamaguchi,27.0,0.1031564012872448,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+6,4,percent,Cristian de la Fuente,26.0,0.1150984372945766,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+6,4,percent,Priscilla Presley,22.0,0.1156678271818607,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+6,4,percent,Marlee Matlin,24.0,0.1156877319127296,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+6,4,percent,Shannon Elizabeth,28.0,0.1146952297587797,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+6,4,percent,Marissa Jaret Winokur,24.0,0.1160082201727795,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+6,4,percent,Jason Taylor,29.0,0.115305827606859,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+6,4,percent,Kristi Yamaguchi,29.0,0.1154318186064954,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+6,5,percent,Cristian de la Fuente,23.0,0.1315753613512844,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+6,5,percent,Marlee Matlin,22.0,0.1319981115813972,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+6,5,percent,Jason Taylor,27.0,0.1306183688854534,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+6,5,percent,Kristi Yamaguchi,29.0,0.1305751091657898,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+6,5,percent,Mario,27.0,0.1303623501262524,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+6,6,percent,Shannon Elizabeth,24.0,0.1517736920088312,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+6,6,percent,Jason Taylor,24.0,0.1525926377520295,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+6,6,percent,Kristi Yamaguchi,30.0,0.1508619219406672,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+6,6,percent,Mario,28.0,0.1506450996909766,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+6,7,percent,Cristian de la Fuente,23.0,0.1814017545624408,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+6,7,percent,Jason Taylor,27.5,0.177863190801752,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+6,8,percent,Cristian de la Fuente,28.5,0.2201049439388606,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+6,8,percent,Marissa Jaret Winokur,25.0,0.2231711407878512,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+6,10,percent,Cristian de la Fuente,26.0,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+7,1,percent,Ted McGinley,18.5,0.0833333333333333,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+7,1,percent,Cloris Leachman,16.0,0.0833333333333333,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+7,1,percent,Susan Lucci,18.5,0.0833333333333333,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+7,1,percent,Cody Linley,20.5,0.0833333333333333,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+7,1,percent,Maurice Greene,19.5,0.0833333333333333,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+7,1,percent,Jeffrey Ross,12.0,0.0833333333333333,0,1,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+7,1,percent,Kim Kardashian,18.5,0.0833333333333333,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+7,1,percent,Rocco DiSpirito,17.5,0.0833333333333333,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+7,2,percent,Cloris Leachman,15.0,0.103810236257306,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+7,2,percent,Susan Lucci,21.0,0.1029161194775254,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),False
+7,2,percent,Maurice Greene,19.0,0.1037704566724498,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+7,2,percent,Warren Sapp,24.0,0.1032702896426955,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+7,2,percent,Toni Braxton,23.0,0.1031149596164086,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+7,2,percent,Rocco DiSpirito,16.0,0.1031377767389833,0,0,9.0,6.0,3.0,Fan Favorite (Low Judge),False
+7,2,percent,Brooke Burke,24.0,0.102939672856364,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+7,3,percent,Cloris Leachman,16.0,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+7,3,percent,Susan Lucci,21.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+7,3,percent,Cody Linley,21.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+7,3,percent,Toni Braxton,22.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+7,3,percent,Lance Bass,22.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+7,3,percent,Rocco DiSpirito,20.0,0.1111111111111111,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+7,4,percent,Susan Lucci,24.0,0.1150739147673901,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+7,4,percent,Maurice Greene,20.0,0.1154681424949405,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+7,4,percent,Warren Sapp,22.0,0.1159812082799771,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+7,4,percent,Lance Bass,26.0,0.1151660550543132,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+7,4,percent,Brooke Burke,26.0,0.1152647370540091,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+7,5,percent,Cloris Leachman,21.0,0.1317568248056124,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+7,5,percent,Susan Lucci,22.0,0.1318299888726475,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+7,5,percent,Cody Linley,28.0,0.1305037447934118,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+7,5,percent,Maurice Greene,27.0,0.1301738804547294,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+7,5,percent,Toni Braxton,22.0,0.0828324808201087,1,1,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+7,5,percent,Lance Bass,21.0,0.1313131675200493,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+7,5,percent,Brooke Burke,29.0,0.1303518122214694,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+7,6,percent,Maurice Greene,21.0,0.152452400921965,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+7,6,percent,Lance Bass,27.0,0.1501535312051281,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+7,6,percent,Brooke Burke,26.0,0.1508090565231851,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+7,7,percent,Cody Linley,22.0,0.1808013258605129,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+7,7,percent,Warren Sapp,21.0,0.1813777952530972,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+7,7,percent,Brooke Burke,30.0,0.1776797583799312,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+7,8,percent,Cody Linley,24.0,0.2224357833267336,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+7,8,percent,Brooke Burke,27.5,0.2197830138313641,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+7,10,percent,Warren Sapp,27.5,0.3333333333333333,0,1,2.0,1.0,1.0,Fan Favorite (Low Judge),False
+7,10,percent,Lance Bass,27.5,0.3333333333333333,0,0,2.0,1.0,1.0,Fan Favorite (Low Judge),False
+8,1,percent,Denise Richards,18.0,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+8,1,percent,David Alan Grier,19.0,0.0769230769230769,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+8,1,percent,Lawrence Taylor,16.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+8,1,percent,Ty Murray,14.0,0.0769230769230769,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+8,1,percent,Steve Wozniak,13.0,0.0769230769230769,0,1,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+8,1,percent,Belinda Carlisle,17.0,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+8,1,percent,Chuck Wicks,20.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+8,1,percent,Lil' Kim,21.0,0.0769230769230769,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+8,1,percent,Steve-O,17.0,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+8,1,percent,Holly Madison,18.0,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+8,2,percent,Gilles Marini,27.0,0.0781476180705996,0,0,1.0,12.0,-11.0,Judge Favorite (Low Fan),False
+8,2,percent,Denise Richards,21.0,0.0783935857715714,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+8,2,percent,David Alan Grier,17.0,0.0784803290943524,0,0,11.0,7.0,4.0,Fan Favorite (Low Judge),False
+8,2,percent,Lawrence Taylor,20.0,0.0787403855003213,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+8,2,percent,Shawn Johnson,24.0,0.0782962664884102,0,0,3.0,10.0,-7.0,Judge Favorite (Low Fan),False
+8,2,percent,Steve Wozniak,17.0,0.0785215974445322,0,0,11.0,6.0,5.0,Fan Favorite (Low Judge),False
+8,2,percent,Belinda Carlisle,18.0,0.0573595604149732,1,1,9.0,13.0,-4.0,Judge Favorite (Low Fan),False
+8,2,percent,Chuck Wicks,20.0,0.0791742067785309,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+8,2,percent,Lil' Kim,23.0,0.0782807403189829,0,0,4.0,11.0,-7.0,Judge Favorite (Low Fan),False
+8,2,percent,Steve-O,14.0,0.0784023651979067,0,0,13.0,8.0,5.0,Fan Favorite (Low Judge),False
+8,2,percent,Holly Madison,18.0,0.0790091928873775,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+8,2,percent,Melissa Rycroft,26.0,0.0785787947703018,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+8,3,percent,Gilles Marini,27.0,0.0852543352580707,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+8,3,percent,David Alan Grier,24.0,0.0851339517122916,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+8,3,percent,Ty Murray,23.0,0.0856942816934539,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+8,3,percent,Shawn Johnson,27.0,0.0852202552574907,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+8,3,percent,Steve Wozniak,10.0,0.0859359369033206,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+8,3,percent,Chuck Wicks,23.0,0.0850895245549787,0,0,6.0,11.0,-5.0,Judge Favorite (Low Fan),False
+8,3,percent,Lil' Kim,25.0,0.0851600930705147,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+8,3,percent,Holly Madison,17.0,0.0859300698740569,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+8,3,percent,Melissa Rycroft,27.0,0.085105832679819,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+8,4,percent,David Alan Grier,22.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+8,4,percent,Lawrence Taylor,19.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+8,4,percent,Ty Murray,25.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+8,4,percent,Shawn Johnson,25.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+8,4,percent,Steve Wozniak,12.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+8,4,percent,Chuck Wicks,22.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+8,4,percent,Steve-O,15.0,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+8,4,percent,Holly Madison,16.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+8,5,percent,Gilles Marini,29.0,0.1153436996572367,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+8,5,percent,David Alan Grier,22.0,0.075724487459226,1,1,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+8,5,percent,Lawrence Taylor,20.0,0.1157354434221066,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+8,5,percent,Ty Murray,21.0,0.1159327878849769,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+8,5,percent,Lil' Kim,26.0,0.1149782745713468,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+8,5,percent,Steve-O,18.0,0.1163941861728091,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+8,5,percent,Melissa Rycroft,25.0,0.1150052069644614,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+8,6,percent,Gilles Marini,26.0,0.1301110590264775,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+8,6,percent,Lawrence Taylor,22.0,0.1316268723208486,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+8,6,percent,Ty Murray,18.0,0.1321483205165668,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+8,6,percent,Shawn Johnson,26.0,0.1300582289167096,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+8,6,percent,Lil' Kim,28.0,0.1309095622517783,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+8,6,percent,Melissa Rycroft,27.0,0.1308375456370878,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+8,7,percent,Ty Murray,24.0,0.1517054737953003,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+8,7,percent,Shawn Johnson,28.0,0.1506871527376441,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+8,7,percent,Lil' Kim,26.0,0.1520019051997723,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+8,7,percent,Melissa Rycroft,29.0,0.1508112209883655,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+8,8,percent,Melissa Rycroft,23.0,0.1811302077366857,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+8,9,percent,Ty Murray,23.0,0.224256828037293,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+8,11,percent,Melissa Rycroft,28.5,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+9,1,percent,Ashley Hamiliton,18.9999,0.0666666666666666,0,1,14.0,1.0,13.0,Fan Favorite (Low Judge),False
+9,1,percent,Debi Mazar,22.0,0.0666666666666666,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+9,1,percent,Melissa Joan Hart,24.0,0.0666666666666666,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+9,1,percent,Mark Dacascos,28.9998,0.0666666666666666,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+9,1,percent,Chuck Liddell,22.0,0.0666666666666666,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+9,1,percent,Natalie Coughlin,26.9998,0.0666666666666666,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+9,1,percent,Louie Vito,26.9998,0.0666666666666666,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+9,1,percent,Michael Irvin,19.0,0.0666666666666666,0,0,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+9,1,percent,Kathy Ireland,19.9999,0.0666666666666666,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+9,1,percent,Macy Gray,18.9999,0.0666666666666666,0,0,14.0,1.0,13.0,Fan Favorite (Low Judge),False
+9,1,percent,Donny Osmond,29.9999,0.0666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+9,1,percent,Kelly Osbourne,30.9998,0.0666666666666666,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+9,2,percent,Debi Mazar,21.0,0.0782445748872149,0,0,4.0,11.0,-7.0,Judge Favorite (Low Fan),False
+9,2,percent,Mark Dacascos,21.0,0.0784935517547911,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+9,2,percent,Chuck Liddell,19.0,0.0781509075275573,0,0,9.0,12.0,-3.0,Judge Favorite (Low Fan),False
+9,2,percent,Louie Vito,19.0,0.0786972718865152,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),False
+9,2,percent,Michael Irvin,20.0,0.0788578895952535,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+9,2,percent,Joanna Krupa,20.0,0.0791588310362081,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+9,2,percent,Aaron Carter,27.0,0.0786110220424972,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+9,2,percent,Mya,27.0,0.0783989386149639,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+9,2,percent,Donny Osmond,25.0,0.0785334490406149,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+9,3,percent,Melissa Joan Hart,19.0,0.0858405382378113,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+9,3,percent,Chuck Liddell,17.0,0.0854538766059298,0,0,10.0,5.0,5.0,Fan Favorite (Low Judge),False
+9,3,percent,Natalie Coughlin,26.0,0.0847397143373706,0,0,2.0,11.0,-9.0,Judge Favorite (Low Fan),False
+9,3,percent,Michael Irvin,14.0,0.0857644387118624,0,0,12.0,3.0,9.0,Fan Favorite (Low Judge),False
+9,3,percent,Joanna Krupa,23.0,0.0851937236115195,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+9,3,percent,Aaron Carter,21.0,0.0852769811194585,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+9,3,percent,Mya,27.0,0.0849235295019288,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+9,3,percent,Kelly Osbourne,20.0,0.0858470259341089,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+9,4,percent,Melissa Joan Hart,28.0,0.0933435848588555,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+9,4,percent,Louie Vito,16.0,0.0941233679920161,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+9,4,percent,Michael Irvin,16.0,0.0940221174308697,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+9,4,percent,Mya,28.0,0.0932974083560607,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+9,4,percent,Kelly Osbourne,23.0,0.0928715122156823,0,0,6.0,10.0,-4.0,Judge Favorite (Low Fan),False
+9,5,percent,Mark Dacascos,26.0,0.103118964270142,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+9,5,percent,Louie Vito,22.0,0.1033503746363053,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+9,5,percent,Michael Irvin,21.0,0.104058353535822,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+9,5,percent,Aaron Carter,24.0,0.103075810055992,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+9,5,percent,Donny Osmond,29.0,0.1028720982839451,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+9,6,percent,Melissa Joan Hart,23.9999,0.1111111111111111,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+9,6,percent,Mark Dacascos,32.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+9,6,percent,Louie Vito,24.0,0.1111111111111111,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+9,6,percent,Michael Irvin,21.9998,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+9,6,percent,Donny Osmond,30.9999,0.1111111111111111,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+9,6,percent,Kelly Osbourne,24.9998,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+9,7,percent,Mark Dacascos,21.5,0.1428571428571428,0,1,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+9,7,percent,Michael Irvin,23.5,0.1428571428571428,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+9,7,percent,Mya,24.5,0.1428571428571428,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+9,8,percent,Mya,29.5,0.2178187145250665,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+9,8,percent,Donny Osmond,25.0,0.2221800879928542,0,0,4.0,2.0,2.0,Fan Favorite (Low Judge),False
+9,9,percent,Donny Osmond,24.666600000000003,0.2908809104479227,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+9,10,percent,Kelly Osbourne,25.2222,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+10,1,percent,Aiden Turner,15.0,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+10,1,percent,Shannen Doherty,18.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+10,1,percent,Niecy Nash,18.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+10,1,percent,Buzz Aldrin,14.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+10,1,percent,Chad Ochocinco,18.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+10,1,percent,Kate Gosselin,16.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+10,1,percent,Jake Pavelka,20.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+10,2,percent,Aiden Turner,19.0,0.0935184352167831,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+10,2,percent,Shannen Doherty,20.0,0.0652155761754705,1,0,6.0,11.0,-5.0,Judge Favorite (Low Fan),False
+10,2,percent,Buzz Aldrin,12.0,0.0943182924136951,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+10,2,percent,Chad Ochocinco,16.0,0.0937250741046096,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),False
+10,2,percent,Evan Lysacek,24.0,0.0933928288782271,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+10,2,percent,Pamela Anderson,22.0,0.0931067514008607,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),False
+10,2,percent,Nicole Scherzinger,28.0,0.0928191661172438,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+10,2,percent,Erin Andrews,23.0,0.0933346281109952,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+10,2,percent,Kate Gosselin,15.0,0.0937862173184056,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+10,3,percent,Niecy Nash,21.0,0.1035925872853889,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+10,3,percent,Evan Lysacek,26.0,0.1028144299860106,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+10,3,percent,Erin Andrews,23.0,0.1028677153211264,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+10,3,percent,Kate Gosselin,15.0,0.103574830660744,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+10,4,percent,Evan Lysacek,26.0,0.1150922725821845,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+10,4,percent,Nicole Scherzinger,25.0,0.1150680482941387,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+10,4,percent,Kate Gosselin,16.0,0.1162196697398715,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+10,5,percent,Chad Ochocinco,18.0,0.1318658005180543,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+10,5,percent,Evan Lysacek,27.0,0.1302600033452325,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+10,5,percent,Pamela Anderson,21.0,0.1319146483478061,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+10,5,percent,Nicole Scherzinger,29.0,0.1297516805910236,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+10,6,percent,Niecy Nash,25.9998,0.153322015589998,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+10,6,percent,Evan Lysacek,27.0,0.1522210214272148,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+10,6,percent,Nicole Scherzinger,35.9999,0.1501102867341441,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+10,6,percent,Erin Andrews,34.0,0.1502071824265063,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+10,7,percent,Niecy Nash,24.5,0.1804273699745776,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+10,7,percent,Evan Lysacek,27.0,0.1787613570461207,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+10,7,percent,Nicole Scherzinger,27.0,0.1791596511771403,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+10,7,percent,Erin Andrews,25.5,0.1806077335212414,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+10,8,percent,Chad Ochocinco,22.5,0.2241078757739124,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+10,10,percent,Evan Lysacek,26.8887,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+11,1,percent,Kyle Massey,23.0,0.0847388891710507,0,0,2.0,11.0,-9.0,Judge Favorite (Low Fan),True
+11,1,percent,Jennifer Grey,24.0,0.0851905437536503,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),True
+11,1,percent,Kurt Warner,19.0,0.0850631822943682,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),True
+11,1,percent,Margaret Cho,15.0,0.0859609121457054,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),True
+11,1,percent,Michael Bolton,16.0,0.0855576388924309,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),True
+11,1,percent,Brandy,23.0,0.0850081158226316,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),True
+11,1,percent,The Situation,15.0,0.0859004241717469,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),True
+11,2,percent,Jennifer Grey,24.0,0.0934314936629921,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),True
+11,2,percent,Rick Fox,21.0,0.0937364595045938,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),True
+11,2,percent,Kurt Warner,21.0,0.0938651091936474,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+11,2,percent,Margaret Cho,18.0,0.0937024285784356,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),True
+11,2,percent,Brandy,21.0,0.093117564135377,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),True
+11,2,percent,Audrina Patridge,23.0,0.0933705046393273,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),True
+11,2,percent,Bristol Palin,22.0,0.0932718373324567,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),True
+11,3,percent,Kyle Massey,23.0,0.1038377113396201,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+11,3,percent,Rick Fox,24.0,0.1030145361417722,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),True
+11,3,percent,Kurt Warner,23.0,0.1030595817074254,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),True
+11,3,percent,Brandy,24.0,0.1031950559968503,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),True
+11,3,percent,The Situation,20.0,0.103206498200589,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),True
+11,3,percent,Audrina Patridge,26.0,0.103150218160946,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),True
+11,3,percent,Bristol Palin,19.0,0.1034009834715528,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),True
+11,4,percent,Kyle Massey,20.0,0.1151604498598814,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),True
+11,4,percent,Jennifer Grey,28.0,0.1141892277834899,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),True
+11,4,percent,Kurt Warner,17.0,0.1158661849207065,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),True
+11,4,percent,Bristol Palin,16.0,0.1164588925180197,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),True
+11,5,percent,Kyle Massey,20.0,0.1319060852172058,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),True
+11,5,percent,Jennifer Grey,25.0,0.1304869610021079,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),True
+11,5,percent,Brandy,27.0,0.130283087862035,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),True
+11,5,percent,Bristol Palin,18.0,0.1318566916918976,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),True
+11,6,percent,Kurt Warner,21.9999,0.1536019628559675,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),True
+11,6,percent,Brandy,35.9999,0.1503648766133502,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),True
+11,6,percent,Audrina Patridge,31.9998,0.0903980022792618,1,1,2.0,7.0,-5.0,Judge Favorite (Low Fan),True
+11,7,percent,Kyle Massey,33.5,0.1797278938618255,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),True
+11,7,percent,Brandy,36.5,0.1784496486904979,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),True
+11,7,percent,Bristol Palin,32.5,0.1820442385736103,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),True
+11,8,percent,Jennifer Grey,28.5,0.2191827933643322,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),True
+11,8,percent,Bristol Palin,23.5,0.2242772816446385,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+11,9,percent,Bristol Palin,26.5,0.2923721535017801,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+11,10,percent,Bristol Palin,25.666600000000003,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),True
+12,1,percent,Sugar Ray Leonard,17.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+12,1,percent,Chris Jericho,19.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+12,1,percent,Petra Nemcova,18.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+12,1,percent,Mike Catherwood,13.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+12,1,percent,Romeo,19.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+12,1,percent,Wendy Williams,14.0,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+12,1,percent,Kendra Wilkinson,18.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+12,2,percent,Ralph Macchio,21.0,0.093294122216509,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+12,2,percent,Kirstie Alley,20.0,0.0928627685753944,0,0,5.0,10.0,-5.0,Judge Favorite (Low Fan),False
+12,2,percent,Hines Ward,23.0,0.0930142939956614,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+12,2,percent,Sugar Ray Leonard,17.0,0.09377644939061,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+12,2,percent,Petra Nemcova,18.0,0.0940842297552563,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+12,2,percent,Romeo,23.0,0.0933691655284535,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+12,2,percent,Wendy Williams,17.0,0.0934546278423524,0,0,9.0,6.0,3.0,Fan Favorite (Low Judge),False
+12,3,percent,Ralph Macchio,21.0,0.1035532889688771,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+12,3,percent,Chelsea Kane,23.0,0.1030180090697502,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+12,3,percent,Petra Nemcova,25.0,0.1029837732019113,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+12,3,percent,Romeo,20.0,0.1033784042160506,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+12,4,percent,Ralph Macchio,25.0,0.1154009517103593,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+12,4,percent,Chelsea Kane,26.0,0.1155070192819748,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+12,4,percent,Kirstie Alley,22.0,0.1158053177001308,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+12,4,percent,Chris Jericho,23.0,0.1151087998659033,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+12,4,percent,Petra Nemcova,23.0,0.1150627357118177,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+12,4,percent,Kendra Wilkinson,18.0,0.1155946219549853,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),False
+12,5,percent,Ralph Macchio,22.0,0.1315398575116765,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+12,5,percent,Chelsea Kane,26.0,0.1308998713763673,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+12,5,percent,Chris Jericho,26.0,0.13007177769628,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+12,5,percent,Kendra Wilkinson,22.0,0.1308580009312495,0,0,6.0,6.0,0.0,Judge Favorite (Low Fan),False
+12,6,percent,Ralph Macchio,24.0,0.1520929626731737,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+12,6,percent,Chelsea Kane,28.0,0.1510459080921689,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+12,6,percent,Kirstie Alley,26.0,0.1521523171524876,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+12,6,percent,Romeo,28.0,0.1503354818403034,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+12,7,percent,Ralph Macchio,33.0,0.1794942309840039,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+12,7,percent,Kirstie Alley,30.0,0.1800731125541392,0,0,5.0,3.0,2.0,Fan Favorite (Low Judge),False
+12,7,percent,Hines Ward,33.0,0.1786713614277521,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+12,7,percent,Romeo,30.0,0.1802626665958172,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+12,8,percent,Ralph Macchio,23.0,0.2236999490367985,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+12,8,percent,Chelsea Kane,27.5,0.2189415660345154,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+12,10,percent,Kirstie Alley,27.9999,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+13,1,percent,Elisabetta Canalis,15.0,0.0852866285840265,0,0,11.0,8.0,3.0,Fan Favorite (Low Judge),False
+13,1,percent,David Arquette,18.0,0.0849835156734342,0,0,6.0,11.0,-5.0,Judge Favorite (Low Fan),False
+13,1,percent,Ricki Lake,20.0,0.0850895130642555,0,0,4.0,10.0,-6.0,Judge Favorite (Low Fan),False
+13,1,percent,J.R. Martinez,22.0,0.0852686971419228,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+13,1,percent,Carson Kressley,17.0,0.0855313796934208,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+13,1,percent,Chaz Bono,17.0,0.0857998600524391,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+13,1,percent,Rob Kardashian,16.0,0.0853644831704579,0,0,9.0,6.0,3.0,Fan Favorite (Low Judge),False
+13,2,percent,Elisabetta Canalis,21.0,0.0651297632593499,1,1,4.0,11.0,-7.0,Judge Favorite (Low Fan),False
+13,2,percent,David Arquette,18.0,0.0935538017802973,0,0,9.0,6.0,3.0,Fan Favorite (Low Judge),False
+13,2,percent,Ricki Lake,23.0,0.0933456634509553,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+13,2,percent,J.R. Martinez,22.0,0.0930762273895725,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+13,2,percent,Hope Solo,19.0,0.093648855945543,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+13,2,percent,Chynna Phillips,21.0,0.0930158801312761,0,0,4.0,10.0,-6.0,Judge Favorite (Low Fan),False
+13,2,percent,Chaz Bono,17.0,0.0938841362821265,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+13,3,percent,J.R. Martinez,26.0,0.1028054334004787,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+13,3,percent,Chynna Phillips,26.0,0.102825612167426,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+13,3,percent,Kristin Cavallari,24.0,0.0703767424681541,1,1,4.0,10.0,-6.0,Judge Favorite (Low Fan),False
+13,3,percent,Carson Kressley,23.0,0.1033262258742097,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),False
+13,3,percent,Chaz Bono,18.0,0.1038542401218756,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+13,3,percent,Nancy Grace,21.0,0.1036608183077671,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+13,3,percent,Rob Kardashian,24.0,0.102855855327982,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+13,4,percent,David Arquette,23.0,0.1158423231508162,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+13,4,percent,Ricki Lake,29.0,0.1149535676686344,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+13,4,percent,J.R. Martinez,26.0,0.1153673941201563,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+13,4,percent,Hope Solo,24.0,0.1150426668176472,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+13,4,percent,Chynna Phillips,21.0,0.076094641964974,1,1,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+13,4,percent,Carson Kressley,20.0,0.1155183289158213,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),False
+13,4,percent,Chaz Bono,21.0,0.1157661420127486,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+13,4,percent,Nancy Grace,21.0,0.1160882214945225,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+13,4,percent,Rob Kardashian,24.0,0.1153267138546778,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+13,5,percent,J.R. Martinez,28.0,0.1300989596020277,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+13,5,percent,Chaz Bono,21.0,0.1316263850625404,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+13,5,percent,Nancy Grace,22.0,0.1317195921524622,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+13,6,percent,Ricki Lake,29.0,0.1502299272682608,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+13,6,percent,J.R. Martinez,29.0,0.150779735287931,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+13,6,percent,Hope Solo,20.0,0.1527512491532814,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+13,6,percent,Rob Kardashian,22.0,0.1520015763948691,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+13,7,percent,Ricki Lake,26.5,0.1788648293726804,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+13,7,percent,Nancy Grace,22.0,0.180765950746445,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+13,8,percent,J.R. Martinez,30.0,0.2186605902826817,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+13,8,percent,Rob Kardashian,25.5,0.222411740329004,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+13,10,percent,Ricki Lake,27.9999,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+14,1,percent,Jack Wagner,23.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+14,1,percent,Sherri Sheperd,23.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+14,1,percent,Roshon Fegan,23.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+14,1,percent,Melissa Gilbert,20.0,0.0833333333333333,0,1,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+14,1,percent,Martina Navratilova,20.0,0.0833333333333333,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+14,1,percent,Donald Driver,21.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+14,1,percent,Gavin DeGraw,20.0,0.0833333333333333,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+14,1,percent,Gladys Knight,23.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+14,1,percent,Maria Menounos,21.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+14,2,percent,William Levy,25.0,0.0852101260080229,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+14,2,percent,Jack Wagner,21.0,0.085511639808541,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+14,2,percent,Sherri Sheperd,23.0,0.0855145809472509,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+14,2,percent,Roshon Fegan,26.0,0.0852630327764674,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+14,2,percent,Gavin DeGraw,21.0,0.0855505995681239,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+14,2,percent,Gladys Knight,19.0,0.0852784382798418,0,0,11.0,7.0,4.0,Fan Favorite (Low Judge),False
+14,2,percent,Katherine Jenkins,26.0,0.0850557625216579,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+14,3,percent,William Levy,28.0,0.0930232846486422,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),False
+14,3,percent,Jack Wagner,24.0,0.0654935274101642,1,1,7.0,11.0,-4.0,Judge Favorite (Low Fan),False
+14,3,percent,Sherri Sheperd,24.0,0.0934742357585723,0,0,7.0,5.0,2.0,Fan Favorite (Low Judge),False
+14,3,percent,Roshon Fegan,25.0,0.093788657021773,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+14,3,percent,Melissa Gilbert,24.0,0.0934649590174297,0,0,7.0,6.0,1.0,Fan Favorite (Low Judge),False
+14,3,percent,Donald Driver,26.0,0.0933742791820045,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+14,3,percent,Gavin DeGraw,24.0,0.0935032608635459,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+14,3,percent,Gladys Knight,24.0,0.0938477943028751,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+14,3,percent,Katherine Jenkins,29.0,0.0932817534036715,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+14,3,percent,Maria Menounos,27.0,0.0931906971863292,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+14,4,percent,William Levy,22.0,0.1035538113898255,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+14,4,percent,Donald Driver,27.0,0.103111281386931,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+14,4,percent,Gavin DeGraw,23.0,0.1039341421620587,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+14,4,percent,Gladys Knight,20.0,0.1033719264499201,0,0,10.0,5.0,5.0,Fan Favorite (Low Judge),False
+14,4,percent,Katherine Jenkins,24.0,0.1025698575371504,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),False
+14,5,percent,William Levy,29.0,0.1142621234421837,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+14,5,percent,Melissa Gilbert,21.0,0.1161039468611107,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+14,5,percent,Gladys Knight,22.0,0.1164634132057158,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+14,5,percent,Katherine Jenkins,29.0,0.1150043123264489,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+14,6,percent,Jaleel White,36.9998,0.1305208532387669,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+14,6,percent,Roshon Fegan,27.9998,0.1316743061252443,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+14,6,percent,Katherine Jenkins,38.9999,0.1301229474467224,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+14,6,percent,Maria Menounos,29.9999,0.1318779707398112,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+14,7,percent,William Levy,26.5,0.1506087424760074,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+14,7,percent,Roshon Fegan,26.0,0.1519928644856047,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+14,7,percent,Melissa Gilbert,23.5,0.1529319638799328,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+14,7,percent,Maria Menounos,28.5,0.1512705474448969,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+14,8,percent,Melissa Gilbert,25.5,0.1666666666666666,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+14,8,percent,Maria Menounos,26.5,0.1666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+14,9,percent,Katherine Jenkins,28.0,0.2893557845010118,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+14,9,percent,Maria Menounos,29.5,0.1354094273571535,1,1,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+14,10,percent,William Levy,29.666600000000003,0.3333333333333333,0,1,2.0,1.0,1.0,Fan Favorite (Low Judge),False
+14,10,percent,Donald Driver,29.666600000000003,0.3333333333333333,0,0,2.0,1.0,1.0,Fan Favorite (Low Judge),False
+15,1,percent,Gilles Marini,24.0,0.0785026652461067,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+15,1,percent,Sabrina Bryan,22.5,0.0784389929615887,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+15,1,percent,Kirstie Alley,19.0,0.0788895017749869,0,0,12.0,2.0,10.0,Fan Favorite (Low Judge),False
+15,1,percent,Kelly Monaco,21.5,0.0789467367397254,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+15,1,percent,Apolo Anton Ohno,22.0,0.0780948767323482,0,0,4.0,11.0,-7.0,Judge Favorite (Low Fan),False
+15,1,percent,Emmitt Smith,24.5,0.0786723813640545,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+15,1,percent,Helio Castroneves,21.5,0.0783939644812503,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+15,1,percent,Joey Fatone,20.5,0.0788280922296152,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+15,2,percent,Kirstie Alley,21.0,0.0854888596106847,0,0,11.0,4.0,7.0,Fan Favorite (Low Judge),False
+15,2,percent,Shawn Johnson,25.0,0.0851269485663069,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+15,2,percent,Helio Castroneves,23.0,0.0851178102149426,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+15,2,percent,Joey Fatone,22.5,0.0611348823200792,1,1,7.0,12.0,-5.0,Judge Favorite (Low Fan),False
+15,2,percent,Bristol Palin,18.0,0.0860989225818289,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+15,2,percent,Melissa Rycroft,23.5,0.0849199892242189,0,0,5.0,11.0,-6.0,Judge Favorite (Low Fan),False
+15,3,percent,Gilles Marini,25.5,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+15,3,percent,Sabrina Bryan,25.5,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+15,3,percent,Kirstie Alley,24.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+15,3,percent,Apolo Anton Ohno,25.5,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+15,3,percent,Emmitt Smith,25.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+15,3,percent,Helio Castroneves,25.5,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+15,3,percent,Drew Lachey,24.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+15,3,percent,Bristol Palin,22.5,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+15,4,percent,Kirstie Alley,30.0,0.1156444663863722,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),False
+15,4,percent,Kelly Monaco,37.5,0.1148926718174128,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+15,4,percent,Apolo Anton Ohno,34.5,0.116010584915416,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+15,4,percent,Emmitt Smith,36.0,0.1158223635522976,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+15,4,percent,Shawn Johnson,39.5,0.1149933628105198,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+15,5,percent,Kirstie Alley,26.25,0.125,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+15,5,percent,Kelly Monaco,25.75,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+15,5,percent,Emmitt Smith,28.0,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+15,6,percent,Gilles Marini,27.5,0.1312811975011326,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+15,6,percent,Sabrina Bryan,30.0,0.0824882867742911,1,1,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+15,6,percent,Kelly Monaco,27.0,0.1310804584043396,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+15,6,percent,Apolo Anton Ohno,30.0,0.1306892879715914,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+15,6,percent,Emmitt Smith,26.5,0.1305207909030098,0,0,8.0,7.0,1.0,Fan Favorite (Low Judge),False
+15,6,percent,Shawn Johnson,28.0,0.1316923646899369,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+15,7,percent,Gilles Marini,33.4998,0.1428571428571428,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+15,7,percent,Kirstie Alley,27.9999,0.1428571428571428,0,1,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+15,7,percent,Apolo Anton Ohno,33.0,0.1428571428571428,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+15,7,percent,Emmitt Smith,34.4999,0.1428571428571428,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+15,8,percent,Kirstie Alley,25.5,0.1428571428571428,0,1,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+15,8,percent,Kelly Monaco,28.3333,0.1428571428571428,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+15,8,percent,Emmitt Smith,29.0554,0.1428571428571428,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+15,8,percent,Shawn Johnson,27.8333,0.1428571428571428,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+15,9,percent,Kelly Monaco,27.111,0.2,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+15,9,percent,Emmitt Smith,27.0,0.2,0,1,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+15,10,percent,Shawn Johnson,28.9443,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+16,1,percent,Ingo Rademacher,20.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+16,1,percent,Victor Ortiz,18.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+16,1,percent,Jacoby Jones,20.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+16,1,percent,D. L. Hughley,12.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+16,1,percent,Andy Dick,17.0,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+16,1,percent,Wynonna Judd,18.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+16,1,percent,Lisa Vanderpump,18.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+16,1,percent,Sean Lowe,19.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+16,2,percent,Ingo Rademacher,20.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+16,2,percent,Victor Ortiz,18.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+16,2,percent,Jacoby Jones,23.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+16,2,percent,D. L. Hughley,16.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+16,2,percent,Andy Dick,20.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+16,2,percent,Wynonna Judd,18.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+16,2,percent,Lisa Vanderpump,18.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+16,2,percent,Sean Lowe,20.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+16,3,percent,Zendaya,25.9998,0.0933640736003636,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+16,3,percent,Victor Ortiz,23.0,0.0929552724549569,0,0,4.0,10.0,-6.0,Judge Favorite (Low Fan),False
+16,3,percent,Alexandra Raisman,23.0,0.0934423646474393,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+16,3,percent,Jacoby Jones,25.9998,0.0934545612307912,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+16,3,percent,D. L. Hughley,16.0,0.0938399314409138,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+16,3,percent,Andy Dick,18.0,0.0937509840523881,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+16,3,percent,Lisa Vanderpump,21.0,0.0929675572092345,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+16,3,percent,Sean Lowe,21.0,0.0936442675693658,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+16,4,percent,Zendaya,26.0,0.1029901510424583,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+16,4,percent,Victor Ortiz,18.0,0.1039532068182543,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+16,4,percent,Alexandra Raisman,27.0,0.1031077409636806,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+16,4,percent,Andy Dick,21.0,0.1035214539209204,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+16,4,percent,Kellie Pickler,26.0,0.1028281183600855,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+16,4,percent,Sean Lowe,20.0,0.103673259338647,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+16,5,percent,Ingo Rademacher,21.0,0.1160570198694766,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+16,5,percent,Zendaya,29.0,0.1154832973805734,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+16,5,percent,Victor Ortiz,21.0,0.1158929373907277,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+16,5,percent,Alexandra Raisman,25.0,0.114727031275582,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+16,5,percent,Jacoby Jones,26.0,0.1151773464688849,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+16,5,percent,Andy Dick,18.0,0.116059966316355,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+16,5,percent,Kellie Pickler,27.0,0.1150238597323567,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+16,6,percent,Ingo Rademacher,23.0,0.1316035168360386,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+16,6,percent,Alexandra Raisman,26.0,0.13063093416378,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+16,6,percent,Andy Dick,21.5,0.1310952074819389,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+16,6,percent,Kellie Pickler,27.0,0.1303367288510984,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+16,7,percent,Ingo Rademacher,25.0,0.1519184175208809,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+16,7,percent,Zendaya,30.0,0.1506639746327868,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+16,7,percent,Alexandra Raisman,32.0,0.1505502107056492,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+16,7,percent,Sean Lowe,24.0,0.1525261364157163,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+16,8,percent,Ingo Rademacher,24.0,0.1801869375806893,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+16,8,percent,Alexandra Raisman,28.0,0.1786195564099102,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+16,9,percent,Zendaya,27.5,0.2231893033725162,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+16,10,percent,Jacoby Jones,27.9999,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+17,1,percent,Valerie Harper,21.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+17,1,percent,Brant Daugherty,22.0,0.0833333333333333,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+17,1,percent,Leah Remini,21.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+17,1,percent,Keyshawn Johnson,17.0,0.0833333333333333,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+17,1,percent,Bill Engvall,18.0,0.0833333333333333,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+17,1,percent,Christina Milian,22.0,0.0833333333333333,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+17,1,percent,"Nicole ""Snooki"" Polizzi",23.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+17,1,percent,Jack Osbourne,23.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+17,1,percent,Bill Nye,14.0,0.0833333333333333,0,1,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+17,2,percent,Valerie Harper,19.0,0.0853543603772487,0,0,10.0,4.0,6.0,Fan Favorite (Low Judge),False
+17,2,percent,Elizabeth Berkley Lauren,25.0,0.0851168228530423,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+17,2,percent,Leah Remini,24.0,0.0858791675911464,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+17,2,percent,Corbin Bleu,26.0,0.0851904881823759,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+17,2,percent,Amber Riley,24.0,0.0848672357091798,0,0,4.0,11.0,-7.0,Judge Favorite (Low Fan),False
+17,2,percent,Bill Engvall,21.0,0.0853394421038971,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),False
+17,2,percent,Christina Milian,25.0,0.0850139804059817,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),False
+17,2,percent,"Nicole ""Snooki"" Polizzi",20.0,0.0856083694824712,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),False
+17,2,percent,Bill Nye,17.0,0.0857075296920263,0,0,12.0,2.0,10.0,Fan Favorite (Low Judge),False
+17,3,percent,Valerie Harper,16.0,0.0937206262388581,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+17,3,percent,Brant Daugherty,27.0,0.0933969000743033,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+17,3,percent,Corbin Bleu,26.0,0.0932070047527144,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+17,3,percent,Bill Engvall,24.0,0.0929321231982728,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+17,3,percent,"Nicole ""Snooki"" Polizzi",25.0,0.0929038296162887,0,0,4.0,10.0,-6.0,Judge Favorite (Low Fan),False
+17,3,percent,Jack Osbourne,22.0,0.09338079083795,0,0,9.0,5.0,4.0,Fan Favorite (Low Judge),False
+17,4,percent,Brant Daugherty,21.0,0.1033433846778774,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),False
+17,4,percent,Elizabeth Berkley Lauren,27.0,0.102852096348299,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+17,4,percent,Leah Remini,24.0,0.1039509163187767,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+17,4,percent,Corbin Bleu,27.0,0.1033974372278746,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+17,4,percent,Amber Riley,27.0,0.1027868734635506,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+17,4,percent,Christina Milian,24.0,0.1029884912291037,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+17,5,percent,Leah Remini,22.0,0.1153710685451649,0,0,9.0,7.0,2.0,Fan Favorite (Low Judge),False
+17,5,percent,Corbin Bleu,28.0,0.1154330559317981,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+17,5,percent,Amber Riley,26.0,0.1155217315959433,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+17,5,percent,Christina Milian,28.0,0.0756485552631396,1,1,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+17,6,percent,Leah Remini,27.9999,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+17,6,percent,Corbin Bleu,26.9999,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+17,6,percent,Bill Engvall,23.9999,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+17,6,percent,"Nicole ""Snooki"" Polizzi",30.0,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+17,6,percent,Jack Osbourne,26.9998,0.125,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+17,7,percent,Brant Daugherty,28.5,0.1309500084006369,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+17,7,percent,Leah Remini,26.5,0.1310516440810906,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+17,7,percent,Amber Riley,29.5,0.1308426700562232,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+17,7,percent,Bill Engvall,25.0,0.1311532962787557,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+17,7,percent,"Nicole ""Snooki"" Polizzi",27.0,0.0826258564897652,1,1,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+17,8,percent,Elizabeth Berkley Lauren,25.0,0.1528391657727801,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+17,8,percent,Leah Remini,28.0,0.1508649798684702,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+17,8,percent,Corbin Bleu,30.0,0.1508834875325599,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+17,8,percent,Bill Engvall,24.0,0.1523679265084307,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+17,8,percent,Jack Osbourne,30.0,0.1508720806729521,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+17,9,percent,Elizabeth Berkley Lauren,28.0,0.1009058591707377,1,1,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+17,9,percent,Corbin Bleu,29.0,0.1782597682841319,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+17,9,percent,Amber Riley,25.5,0.1798790359779034,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+17,9,percent,Bill Engvall,21.0,0.1820097332446624,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+17,10,percent,Bill Engvall,30.0,0.2240419967386237,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+17,11,percent,Bill Engvall,25.4999,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+18,1,percent,Danica McKellar,24.0,0.0932599942009157,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+18,1,percent,James Maslow,21.0,0.0938285098058267,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+18,1,percent,Sean Avery,20.0,0.0933148045055532,0,0,10.0,7.0,3.0,Fan Favorite (Low Judge),False
+18,1,percent,Charlie White,27.0,0.0931419244293487,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+18,1,percent,Amy Purdy,24.0,0.0933690617545459,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+18,1,percent,Meryl Davis,24.0,0.0929692229608757,0,0,3.0,10.0,-7.0,Judge Favorite (Low Fan),False
+18,1,percent,Drew Carey,21.0,0.0934605464322728,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+18,1,percent,Cody Simpson,22.0,0.0939998581169651,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+18,2,percent,Candace Cameron Bure,21.0,0.1031748220715898,0,0,7.0,8.0,-1.0,Judge Favorite (Low Fan),False
+18,2,percent,Sean Avery,21.0,0.0701261766484833,1,1,7.0,10.0,-3.0,Judge Favorite (Low Fan),False
+18,2,percent,Charlie White,25.0,0.1033484137122451,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+18,2,percent,Amy Purdy,24.0,0.1028294054861023,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),False
+18,2,percent,Meryl Davis,25.0,0.1033349347830289,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+18,2,percent,Drew Carey,21.0,0.1035041480529824,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+18,2,percent,NeNe Leakes,21.0,0.1032175784364899,0,0,7.0,7.0,0.0,Judge Favorite (Low Fan),False
+18,3,percent,Candace Cameron Bure,32.0,0.1111111111111111,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+18,3,percent,Drew Carey,30.0,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+18,3,percent,Cody Simpson,35.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+18,3,percent,NeNe Leakes,31.0,0.1111111111111111,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+18,4,percent,Danica McKellar,32.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+18,4,percent,Candace Cameron Bure,28.0,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+18,4,percent,Charlie White,33.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+18,4,percent,Drew Carey,33.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+18,4,percent,Cody Simpson,31.0,0.1111111111111111,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+18,4,percent,NeNe Leakes,32.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+18,5,percent,Charlie White,37.0,0.1152607674606422,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+18,5,percent,Meryl Davis,36.0,0.1150399534599124,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+18,5,percent,Drew Carey,28.0,0.116402603503267,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+18,5,percent,NeNe Leakes,36.0,0.1157108693102214,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+18,6,percent,Candace Cameron Bure,32.0,0.1315839977394026,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+18,6,percent,Amy Purdy,38.0,0.1305559828354572,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+18,6,percent,Meryl Davis,40.0,0.130280568150766,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+18,6,percent,NeNe Leakes,33.0,0.1313062160372174,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+18,7,percent,James Maslow,35.0,0.1519540332166093,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+18,7,percent,Charlie White,35.5,0.1515916411023264,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+18,7,percent,Amy Purdy,37.5,0.1512969452834033,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+18,7,percent,Meryl Davis,39.0,0.1513907988486165,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+18,8,percent,Danica McKellar,38.0,0.101486752135462,1,1,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+18,8,percent,James Maslow,36.0,0.1801408390994719,0,0,4.0,2.0,2.0,Fan Favorite (Low Judge),False
+18,8,percent,Candace Cameron Bure,36.0,0.180441708562519,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+18,8,percent,Charlie White,40.0,0.1792275403394998,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+18,8,percent,Amy Purdy,40.0,0.1789993612689714,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+18,8,percent,Meryl Davis,36.0,0.1797037985940686,0,0,4.0,3.0,1.0,Fan Favorite (Low Judge),False
+18,9,percent,Candace Cameron Bure,36.0,0.2224436374269873,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+18,9,percent,Meryl Davis,40.0,0.2190486156578516,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+18,10,percent,Candace Cameron Bure,25.9998,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+19,1,percent,Alfonso Ribeiro,36.0,0.0781883423740419,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+19,1,percent,Randy Couture,31.0,0.078741747657685,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+19,1,percent,Tommy Chong,27.0,0.0788408142134134,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+19,1,percent,Betsey Johnson,20.0,0.0785563048293038,0,0,13.0,8.0,5.0,Fan Favorite (Low Judge),False
+19,1,percent,Michael Waltrip,25.0,0.0786586166628256,0,0,10.0,5.0,5.0,Fan Favorite (Low Judge),False
+19,1,percent,Tavis Smiley,29.0,0.0787357837273188,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+19,1,percent,Bethany Mota,32.0,0.0786149096819719,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+19,1,percent,Sadie Robertson,34.0,0.078131008014175,0,0,2.0,12.0,-10.0,Judge Favorite (Low Fan),False
+19,2,percent,Antonio Sabato Jr.,31.0,0.085024226524555,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+19,2,percent,Jonathan Bennett,30.0,0.0854855161606126,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+19,2,percent,Lea Thompson,35.0,0.0850094061030864,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+19,2,percent,Janel Parrish,34.0,0.084857808996625,0,0,2.0,11.0,-9.0,Judge Favorite (Low Fan),False
+19,2,percent,Alfonso Ribeiro,32.0,0.0854321913078156,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+19,2,percent,Randy Couture,28.0,0.0854642875707641,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),False
+19,2,percent,Betsey Johnson,28.0,0.0856520500794117,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+19,2,percent,Michael Waltrip,24.0,0.0849497660409939,0,0,12.0,10.0,2.0,Fan Favorite (Low Judge),False
+19,2,percent,Tavis Smiley,28.0,0.0610142827353372,1,1,8.0,12.0,-4.0,Judge Favorite (Low Fan),False
+19,2,percent,Sadie Robertson,31.0,0.0857022701225053,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+19,3,percent,Lea Thompson,31.0,0.0937316593386887,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+19,3,percent,Janel Parrish,40.0,0.0928526852068377,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+19,3,percent,Betsey Johnson,29.0,0.0938427744007134,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+19,3,percent,Michael Waltrip,28.0,0.0936967394550282,0,0,10.0,4.0,6.0,Fan Favorite (Low Judge),False
+19,3,percent,Bethany Mota,40.0,0.0927816998545839,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+19,3,percent,Sadie Robertson,32.0,0.0933655178220918,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+19,4,percent,Antonio Sabato Jr.,29.0,0.1025476227434403,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+19,4,percent,Jonathan Bennett,24.0,0.1037546304616571,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+19,4,percent,Lea Thompson,39.0,0.1027660174208692,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+19,4,percent,Alfonso Ribeiro,40.0,0.1030593941743214,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+19,4,percent,Tommy Chong,28.0,0.1035315364600347,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+19,4,percent,Betsey Johnson,29.0,0.0699379497723085,1,1,6.0,10.0,-4.0,Judge Favorite (Low Fan),False
+19,4,percent,Michael Waltrip,25.0,0.1044000534549723,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+19,4,percent,Bethany Mota,33.0,0.1039677083742326,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+19,4,percent,Sadie Robertson,37.0,0.1029536178251189,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+19,5,percent,Antonio Sabato Jr.,28.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+19,5,percent,Jonathan Bennett,24.0,0.1111111111111111,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+19,5,percent,Janel Parrish,33.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+19,5,percent,Tommy Chong,23.0,0.1111111111111111,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+19,5,percent,Michael Waltrip,20.0,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+19,5,percent,Bethany Mota,32.0,0.1111111111111111,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+19,6,percent,Antonio Sabato Jr.,28.0,0.116015178008109,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+19,6,percent,Jonathan Bennett,32.0,0.075806957300344,1,1,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+19,6,percent,Alfonso Ribeiro,39.0,0.1143213019625797,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+19,6,percent,Tommy Chong,28.0,0.1160018315387978,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+19,6,percent,Michael Waltrip,30.0,0.1158481510852676,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+19,6,percent,Bethany Mota,36.0,0.115532303683038,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+19,6,percent,Sadie Robertson,35.0,0.1155056330023295,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+19,7,percent,Lea Thompson,35.0,0.1307192285338378,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+19,7,percent,Tommy Chong,30.0,0.1320055718028212,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+19,7,percent,Michael Waltrip,28.0,0.1320325426719483,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+19,7,percent,Bethany Mota,37.5,0.1299420881817006,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+19,8,percent,Lea Thompson,32.0,0.1523870126192216,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+19,8,percent,Janel Parrish,43.0,0.1501253672869356,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+19,8,percent,Tommy Chong,29.0,0.1530733759826192,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+19,9,percent,Alfonso Ribeiro,38.5,0.1791659060965026,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+19,9,percent,Tommy Chong,28.5,0.181950001651688,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+19,10,percent,Sadie Robertson,37.0,0.2215930047455667,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+19,11,percent,Bethany Mota,38.0,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+20,1,percent,Suzanne Somers,25.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+20,1,percent,Willow Shields,25.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+20,1,percent,Michael Sam,26.0,0.0833333333333333,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+20,1,percent,Robert Herjavec,28.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+20,1,percent,Charlotte McKinney,22.0,0.0833333333333333,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+20,1,percent,Noah Galloway,26.0,0.0833333333333333,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+20,1,percent,Redfoo,22.0,0.0833333333333333,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+20,1,percent,Patti LaBelle,25.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+20,1,percent,Chris Soules,26.0,0.0833333333333333,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+20,2,percent,Willow Shields,32.0,0.08507569989515,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),False
+20,2,percent,Riker Lynch,32.0,0.0853604357296228,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+20,2,percent,Nastia Liukin,34.0,0.0853624552963542,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+20,2,percent,Michael Sam,28.0,0.0850907199652264,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+20,2,percent,Charlotte McKinney,26.0,0.0854744155641396,0,0,11.0,4.0,7.0,Fan Favorite (Low Judge),False
+20,2,percent,Redfoo,31.0,0.0610991210100871,1,0,5.0,12.0,-7.0,Judge Favorite (Low Fan),False
+20,2,percent,Patti LaBelle,28.0,0.0856661071864577,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+20,2,percent,Chris Soules,21.0,0.0857229331273691,0,1,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+20,3,percent,Willow Shields,32.0,0.0930816041619804,0,0,4.0,10.0,-6.0,Judge Favorite (Low Fan),False
+20,3,percent,Riker Lynch,34.0,0.0933154577751358,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+20,3,percent,Rumer Willis,33.0,0.0932731908056327,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+20,3,percent,Nastia Liukin,34.0,0.0934010620698162,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+20,3,percent,Michael Sam,24.0,0.0937753475903648,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+20,3,percent,Robert Herjavec,29.0,0.0936182816381384,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+20,3,percent,Patti LaBelle,22.0,0.0938582045506943,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+20,3,percent,Chris Soules,28.0,0.0935278185669703,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+20,4,percent,Suzanne Somers,28.0,0.1039123971131742,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+20,4,percent,Willow Shields,39.0,0.1027556882413658,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+20,4,percent,Riker Lynch,34.0,0.1029518613354627,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+20,4,percent,Nastia Liukin,36.0,0.1028734246923162,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+20,4,percent,Michael Sam,30.0,0.0703297554111542,1,1,7.0,10.0,-3.0,Judge Favorite (Low Fan),False
+20,4,percent,Noah Galloway,32.0,0.1034886441260151,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+20,4,percent,Chris Soules,27.0,0.1035841848042954,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+20,5,percent,Suzanne Somers,28.0,0.0758333143462049,1,1,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+20,5,percent,Riker Lynch,38.0,0.1151300299984035,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+20,5,percent,Rumer Willis,39.0,0.1150947010932322,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+20,5,percent,Robert Herjavec,24.0,0.1162050897319699,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+20,5,percent,Patti LaBelle,27.0,0.116341178273362,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+20,6,percent,Riker Lynch,38.0,0.1307942690007968,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+20,6,percent,Rumer Willis,35.5,0.1306930194444474,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+20,6,percent,Nastia Liukin,36.5,0.1308969041930232,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+20,6,percent,Robert Herjavec,33.5,0.1311411496926449,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+20,6,percent,Noah Galloway,34.0,0.1318204040159512,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+20,7,percent,Willow Shields,39.0,0.0905934966612836,1,1,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+20,7,percent,Nastia Liukin,41.0,0.1513890329829324,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+20,7,percent,Robert Herjavec,31.0,0.1520873908161799,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+20,7,percent,Chris Soules,31.0,0.1522175765435678,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+20,8,percent,Robert Herjavec,31.0,0.1666666666666666,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+20,8,percent,Noah Galloway,31.5,0.1666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+20,8,percent,Chris Soules,32.0,0.1666666666666666,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+20,9,percent,Nastia Liukin,40.0,0.135633155943374,1,1,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+20,9,percent,Noah Galloway,38.0,0.2892390574855286,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+20,10,percent,Noah Galloway,36.0,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+21,1,percent,Gary Busey,15.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+21,1,percent,Alexa PenaVega,22.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+21,1,percent,Victor Espinoza,15.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+21,1,percent,Alek Skarlatos,22.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+21,1,percent,Chaka Khan,13.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+21,1,percent,Andy Grammer,21.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+21,1,percent,Hayes Grier,21.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+21,1,percent,Paula Deen,15.0,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+21,2,percent,Gary Busey,16.5,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+21,2,percent,Victor Espinoza,18.5,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+21,2,percent,Chaka Khan,15.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+21,2,percent,Andy Grammer,22.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+21,2,percent,Paula Deen,18.5,0.0909090909090909,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+21,3,percent,Gary Busey,25.0,0.1111111111111111,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+21,3,percent,Carlos PenaVega,31.0,0.1111111111111111,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+21,3,percent,Andy Grammer,29.0,0.1111111111111111,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+21,3,percent,Hayes Grier,30.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+21,3,percent,Bindi Irwin,32.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+21,3,percent,Paula Deen,20.0,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+21,4,percent,Nick Carter,27.0,0.1148297014560547,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+21,4,percent,Hayes Grier,27.0,0.1152141815076141,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+21,4,percent,Paula Deen,18.0,0.1161344253180452,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+21,5,percent,Alek Skarlatos,29.0,0.125,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+21,5,percent,Andy Grammer,36.0,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+21,5,percent,Nick Carter,35.0,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+21,5,percent,Hayes Grier,30.0,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+21,5,percent,Paula Deen,26.0,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+21,6,percent,Alexa PenaVega,30.0,0.1317205012213338,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+21,6,percent,Alek Skarlatos,30.0,0.1314388400017405,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+21,6,percent,Andy Grammer,40.0,0.1305944305233505,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+21,6,percent,Bindi Irwin,40.0,0.1301931017950476,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+21,7,percent,Carlos PenaVega,28.0,0.1507412433600866,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+21,7,percent,Alek Skarlatos,26.5,0.1521727942862334,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+21,7,percent,Nick Carter,27.0,0.1520058756796027,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+21,7,percent,Hayes Grier,28.0,0.0910198406000344,1,1,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+21,7,percent,Bindi Irwin,29.0,0.1512299319972535,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+21,8,percent,Alexa PenaVega,26.9998,0.1807377628585373,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+21,8,percent,Alek Skarlatos,25.0,0.1804700843353562,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+21,8,percent,Nick Carter,33.0,0.1782670720810413,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+21,9,percent,Alexa PenaVega,30.0,0.1146594697435638,1,1,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+21,9,percent,Alek Skarlatos,25.5,0.2227558901938874,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+21,9,percent,Bindi Irwin,30.0,0.2193948051651918,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+21,10,percent,Nick Carter,27.0,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+21,11,percent,Alek Skarlatos,27.9999,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+22,1,percent,Mischa Barton,16.0,0.0833333333333333,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+22,1,percent,Kim Fields,20.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+22,1,percent,Jodie Sweetin,20.0,0.0833333333333333,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+22,1,percent,Doug Flutie,15.0,0.0833333333333333,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+22,1,percent,Von Miller,21.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+22,1,percent,Antonio Brown,21.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+22,1,percent,Paige VanZant,21.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+22,1,percent,Geraldo Rivera,13.0,0.0833333333333333,0,1,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+22,1,percent,Marla Maples,21.0,0.0833333333333333,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+22,2,percent,Mischa Barton,15.0,0.0856459536125419,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+22,2,percent,Kim Fields,19.0,0.08564697261283,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+22,2,percent,Von Miller,20.0,0.0850909131963195,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+22,2,percent,Antonio Brown,19.0,0.0853178697073807,0,0,9.0,6.0,3.0,Fan Favorite (Low Judge),False
+22,2,percent,Paige VanZant,24.0,0.0850075640074936,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+22,2,percent,Nyle DiMarco,20.0,0.0851493541858927,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+22,2,percent,Ginger Zee,21.0,0.0850466590118104,0,0,3.0,10.0,-7.0,Judge Favorite (Low Fan),False
+22,2,percent,Wanya Morris,24.0,0.0852451898774744,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+22,3,percent,Jodie Sweetin,23.0,0.0931611110197036,0,0,3.0,10.0,-7.0,Judge Favorite (Low Fan),False
+22,3,percent,Doug Flutie,20.0,0.0938222536947671,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+22,3,percent,Antonio Brown,20.0,0.0937218876617923,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+22,3,percent,Nyle DiMarco,25.0,0.0932605178977571,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+22,3,percent,Wanya Morris,24.0,0.0933407148308647,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+22,4,percent,Jodie Sweetin,27.0,0.1034415227416202,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),False
+22,4,percent,Doug Flutie,24.0,0.1036165074737313,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+22,4,percent,Von Miller,32.0,0.1040632275581096,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+22,4,percent,Antonio Brown,35.0,0.1031744891176552,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+22,4,percent,Ginger Zee,36.0,0.1027215227482912,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+22,5,percent,Kim Fields,28.0,0.1111111111111111,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+22,5,percent,Doug Flutie,28.0,0.1111111111111111,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+22,5,percent,Von Miller,29.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+22,5,percent,Antonio Brown,26.0,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+22,5,percent,Paige VanZant,31.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+22,5,percent,Wanya Morris,30.0,0.1111111111111111,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+22,6,percent,Von Miller,24.0,0.1157500082505836,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+22,6,percent,Antonio Brown,27.0,0.1149844213748908,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+22,6,percent,Ginger Zee,24.0,0.115712340275736,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+22,6,percent,Wanya Morris,29.0,0.1154202318798122,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+22,7,percent,Kim Fields,26.0,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+22,7,percent,Jodie Sweetin,25.5,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+22,7,percent,Von Miller,26.0,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+22,7,percent,Antonio Brown,26.0,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+22,8,percent,Jodie Sweetin,30.0,0.1009141559019824,1,1,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+22,8,percent,Antonio Brown,27.0,0.1800744966867403,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+22,8,percent,Ginger Zee,30.0,0.1789060471762773,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+22,8,percent,Wanya Morris,25.0,0.1815548707533493,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+22,9,percent,Antonio Brown,27.5,0.2,0,1,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+22,9,percent,Ginger Zee,28.0,0.2,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+22,10,percent,Ginger Zee,28.3332,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+23,1,percent,Jake T. Austin,22.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+23,1,percent,Maureen McCormick,22.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+23,1,percent,Ryan Lochte,24.0,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+23,1,percent,Calvin Johnson Jr.,26.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+23,1,percent,Amber Rose,24.0,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+23,1,percent,Rick Perry,20.0,0.0769230769230769,0,1,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+23,1,percent,Babyface,26.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+23,1,percent,Vanilla Ice,25.0,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+23,1,percent,Terra Jole,25.0,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+23,2,percent,Jake T. Austin,24.0,0.0576531690731538,1,1,10.0,13.0,-3.0,Judge Favorite (Low Fan),False
+23,2,percent,Marilu Henner,27.0,0.0788252742340028,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),False
+23,2,percent,Ryan Lochte,24.0,0.0787324389143323,0,0,10.0,5.0,5.0,Fan Favorite (Low Judge),False
+23,2,percent,Calvin Johnson Jr.,28.0,0.0783035120348005,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+23,2,percent,Laurie Hernandez,32.0,0.0778810729498747,0,0,1.0,12.0,-11.0,Judge Favorite (Low Fan),False
+23,2,percent,Amber Rose,24.0,0.078858623301974,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+23,2,percent,Rick Perry,22.0,0.0789721567386494,0,0,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+23,2,percent,James Hinchcliffe,29.0,0.0784379638799339,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+23,2,percent,Babyface,30.0,0.0785693069085198,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+23,2,percent,Vanilla Ice,26.0,0.0788350127709819,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+23,2,percent,Jana Kramer,29.0,0.0780707295333227,0,0,4.0,11.0,-7.0,Judge Favorite (Low Fan),False
+23,2,percent,Terra Jole,31.0,0.0782954168558586,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),False
+23,3,percent,Marilu Henner,28.0,0.0848322658717057,0,0,5.0,11.0,-6.0,Judge Favorite (Low Fan),False
+23,3,percent,Calvin Johnson Jr.,32.0,0.0852100282429218,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+23,3,percent,Laurie Hernandez,31.0,0.0854215058042631,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+23,3,percent,Amber Rose,25.0,0.085458185135488,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+23,3,percent,Vanilla Ice,23.0,0.0854413917154468,0,0,11.0,4.0,7.0,Fan Favorite (Low Judge),False
+23,3,percent,Jana Kramer,26.0,0.0857303450946722,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+23,3,percent,Terra Jole,30.0,0.0853119337331096,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+23,4,percent,Maureen McCormick,24.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+23,4,percent,Marilu Henner,21.0,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+23,4,percent,Ryan Lochte,22.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+23,4,percent,Calvin Johnson Jr.,23.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,4,percent,Amber Rose,24.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+23,4,percent,Babyface,18.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+23,4,percent,Vanilla Ice,23.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,4,percent,Jana Kramer,23.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,5,percent,Maureen McCormick,24.0,0.1111111111111111,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,5,percent,Ryan Lochte,24.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,5,percent,Calvin Johnson Jr.,24.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,5,percent,Laurie Hernandez,25.0,0.1111111111111111,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+23,5,percent,Amber Rose,24.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,5,percent,Jana Kramer,26.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+23,6,percent,Maureen McCormick,31.0,0.1166727332026445,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,6,percent,Ryan Lochte,30.0,0.1157667478026337,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+23,6,percent,Laurie Hernandez,37.0,0.1148666613874926,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+23,6,percent,James Hinchcliffe,38.0,0.1150809895636737,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+23,6,percent,Jana Kramer,40.0,0.1152250127801635,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+23,6,percent,Terra Jole,30.0,0.1158418179433203,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+23,7,percent,Marilu Henner,32.0,0.1324183976237621,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+23,7,percent,Ryan Lochte,33.0,0.1320855739552764,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+23,7,percent,James Hinchcliffe,37.0,0.130527086447234,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+23,7,percent,Terra Jole,34.5,0.1305224371957189,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+23,8,percent,Marilu Henner,23.0,0.1524732182165846,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+23,8,percent,Laurie Hernandez,33.0,0.1503711780071904,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+23,8,percent,James Hinchcliffe,34.9998,0.1499752650181113,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+23,8,percent,Terra Jole,24.0,0.1538468302390493,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+23,9,percent,James Hinchcliffe,36.0,0.1805443117930008,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+23,10,percent,Calvin Johnson Jr.,28.0,0.2215938861052226,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+23,10,percent,Terra Jole,30.0,0.1151295485793144,1,1,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+23,11,percent,Jana Kramer,35.5,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+24,1,percent,Charo,21.0,0.0833333333333333,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+24,1,percent,Mr. T,20.0,0.0833333333333333,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+24,1,percent,Bonner Bolton,22.0,0.0833333333333333,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+24,1,percent,Chris Kattan,17.0,0.0833333333333333,0,1,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+24,1,percent,Erika Jayne,24.0,0.0833333333333333,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+24,1,percent,Normani,27.0,0.0833333333333333,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+24,1,percent,Nick Viall,24.0,0.0833333333333333,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+24,2,percent,Mr. T,22.0,0.0855739898181095,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+24,2,percent,Heather Morris,30.0,0.0850605795080341,0,0,3.0,10.0,-7.0,Judge Favorite (Low Fan),False
+24,2,percent,Nancy Kerrigan,28.0,0.0852326524034797,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+24,2,percent,David Ross,27.0,0.0855579678127848,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+24,2,percent,Erika Jayne,28.0,0.0851044278443314,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+24,2,percent,Normani,32.0,0.0850243786504323,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+24,2,percent,Nick Viall,25.0,0.0855624243411226,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),False
+24,3,percent,Mr. T,24.0,0.0939930320724923,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+24,3,percent,Heather Morris,33.0,0.0929597318152115,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),False
+24,3,percent,Bonner Bolton,24.0,0.0930886499106262,0,0,9.0,8.0,1.0,Fan Favorite (Low Judge),False
+24,3,percent,David Ross,31.0,0.0930747215844986,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+24,3,percent,Erika Jayne,26.0,0.0939701984980343,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+24,3,percent,Normani,34.0,0.0931999142925057,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+24,4,percent,Heather Morris,35.0,0.1032042876010735,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+24,4,percent,Nancy Kerrigan,33.0,0.1027234734921883,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),False
+24,4,percent,Bonner Bolton,32.0,0.1037761569973706,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+24,4,percent,David Ross,31.0,0.1035070138328299,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+24,4,percent,Rashad Jennings,39.0,0.1027513924725272,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+24,4,percent,Erika Jayne,30.0,0.1033955204435019,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),False
+24,5,percent,Nancy Kerrigan,36.0,0.1150992430684534,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+24,5,percent,Bonner Bolton,30.0,0.1162650373581475,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+24,5,percent,Simone Biles,38.0,0.1149372768613042,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+24,5,percent,David Ross,29.0,0.1156945663675047,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),False
+24,5,percent,Rashad Jennings,32.0,0.115758447999347,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+24,5,percent,Erika Jayne,32.0,0.0758013066178371,1,1,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+24,5,percent,Normani,39.0,0.1155357232654006,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+24,6,percent,Heather Morris,37.0,0.0822613542930491,1,1,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+24,6,percent,David Ross,31.0,0.1313972282476228,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+24,6,percent,Rashad Jennings,35.0,0.1307818789842497,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+24,6,percent,Normani,36.0,0.1304398520724543,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+24,6,percent,Nick Viall,30.5,0.131581718904458,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+24,7,percent,Nancy Kerrigan,36.0,0.1428571428571428,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+24,7,percent,Bonner Bolton,31.0,0.1428571428571428,0,1,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+24,7,percent,David Ross,32.0,0.1428571428571428,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+24,7,percent,Nick Viall,34.0,0.1428571428571428,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+24,8,percent,David Ross,32.5,0.2223684384271665,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+24,8,percent,Normani,39.5,0.2192970517120341,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+24,9,percent,Simone Biles,40.0,0.1345446200394489,1,1,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+24,9,percent,David Ross,35.0,0.2908435088951822,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+24,10,percent,David Ross,36.3333,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+25,1,percent,Sasha Pieterse,18.0,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+25,1,percent,Frankie Muniz,19.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+25,1,percent,Derek Fisher,18.0,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+25,1,percent,Nikki Bella,20.0,0.0769230769230769,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+25,1,percent,Terrell Owens,15.0,0.0769230769230769,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+25,1,percent,Victoria Arlen,19.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+25,1,percent,Barbara Corcoran,14.0,0.0769230769230769,0,1,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+25,1,percent,Debbie Gibson,17.0,0.0769230769230769,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+25,1,percent,Nick Lachey,18.0,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+25,1,percent,Drew Scott,16.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+25,2,percent,Sasha Pieterse,22.5,0.0769230769230769,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+25,2,percent,Derek Fisher,19.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+25,2,percent,Nikki Bella,19.5,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+25,2,percent,Terrell Owens,19.5,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+25,2,percent,Victoria Arlen,22.0,0.0769230769230769,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,2,percent,Barbara Corcoran,17.0,0.0769230769230769,0,1,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+25,2,percent,Lindsey Stirling,22.5,0.0769230769230769,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+25,2,percent,Debbie Gibson,20.5,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+25,2,percent,Nick Lachey,19.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+25,2,percent,Drew Scott,20.5,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+25,3,percent,Sasha Pieterse,19.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+25,3,percent,Frankie Muniz,21.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,3,percent,Derek Fisher,21.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,3,percent,Nikki Bella,21.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,3,percent,Terrell Owens,21.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,3,percent,Victoria Arlen,22.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+25,3,percent,Nick Lachey,21.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,4,percent,Frankie Muniz,24.0,0.0930765418363732,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+25,4,percent,Jordan Fisher,29.0,0.0930551321784563,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+25,4,percent,Nikki Bella,24.0,0.0931395186746559,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+25,4,percent,Terrell Owens,24.0,0.0926406697358272,0,0,4.0,10.0,-6.0,Judge Favorite (Low Fan),False
+25,4,percent,Victoria Arlen,27.0,0.0935509673631532,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+25,4,percent,Nick Lachey,22.0,0.0939611452548884,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+25,4,percent,Vanessa Lachey,24.0,0.0940515624207862,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+25,5,percent,Frankie Muniz,29.0,0.1026483801438025,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+25,5,percent,Nikki Bella,27.0,0.1031173155796939,0,0,4.0,7.0,-3.0,Judge Favorite (Low Fan),False
+25,5,percent,Nick Lachey,22.0,0.1039614373300948,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+25,6,percent,Frankie Muniz,31.0,0.1158888237139378,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,6,percent,Jordan Fisher,39.0,0.114750646317192,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+25,6,percent,Terrell Owens,37.0,0.1152577995857659,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+25,6,percent,Drew Scott,30.0,0.115863479482064,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+25,7,percent,Jordan Fisher,27.0,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+25,7,percent,Nikki Bella,24.0,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+25,7,percent,Terrell Owens,24.5,0.125,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+25,7,percent,Lindsey Stirling,25.5,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,7,percent,Vanessa Lachey,27.0,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+25,8,percent,Jordan Fisher,30.0,0.17841132933422,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+25,8,percent,Victoria Arlen,24.0,0.1803267516445389,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+25,8,percent,Drew Scott,23.5,0.1812043959600955,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+25,9,percent,Jordan Fisher,29.0,0.2191398397059844,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+25,9,percent,Drew Scott,24.0,0.2235192460947157,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+25,10,percent,Drew Scott,37.5,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+26,1,percent,Jamie Anderson,19.0,0.1,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+26,1,percent,Johnny Damon,18.0,0.1,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+26,1,percent,Kareem Abdul-Jabbar,17.0,0.1,0,1,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+26,1,percent,Arike Ogunbowale,20.0,0.1,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+26,1,percent,Jennie Finch Daigle,21.0,0.1,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+26,1,percent,Chris Mazdzer,21.0,0.1,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+26,2,percent,Kareem Abdul-Jabbar,29.5,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+26,2,percent,Jennie Finch Daigle,31.5,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+26,2,percent,Chris Mazdzer,33.0,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+26,2,percent,Tonya Harding,33.0,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+26,2,percent,Josh Norman,31.5,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+26,3,percent,Jennie Finch Daigle,29.0,0.1666666666666666,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+26,3,percent,Chris Mazdzer,33.0,0.1666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+26,4,percent,Tonya Harding,28.0,0.3333333333333333,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+27,1,percent,Juan Pablo Di Pace,22.0,0.0782716758021767,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),True
+27,1,percent,Evanna Lynch,18.0,0.0786432891141881,0,0,9.0,5.0,4.0,Fan Favorite (Low Judge),True
+27,1,percent,Nancy McKeon,19.5,0.0781476544317977,0,0,8.0,11.0,-3.0,Judge Favorite (Low Fan),True
+27,1,percent,John Schneider,18.0,0.078806700116571,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),True
+27,1,percent,Milo Manheim,20.0,0.0784668915635236,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),True
+27,1,percent,DeMarcus Ware,23.0,0.0781321224924433,0,0,1.0,12.0,-11.0,Judge Favorite (Low Fan),True
+27,1,percent,Joe Amabile,14.0,0.0788538282096312,0,0,13.0,3.0,10.0,Fan Favorite (Low Judge),True
+27,2,percent,Juan Pablo Di Pace,26.0,0.0855623805266786,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),True
+27,2,percent,Nancy McKeon,20.5,0.0856723565516388,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),True
+27,2,percent,John Schneider,21.5,0.0856311820523201,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),True
+27,2,percent,Mary Lou Retton,23.0,0.0856209387571098,0,0,7.0,4.0,3.0,Fan Favorite (Low Judge),True
+27,2,percent,Tinashe,26.0,0.0849864310003459,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),True
+27,2,percent,Alexis Ren,24.5,0.0850544539745476,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),True
+27,2,percent,Joe Amabile,17.5,0.0854342761309294,0,0,12.0,6.0,6.0,Fan Favorite (Low Judge),True
+27,3,percent,Juan Pablo Di Pace,30.0,0.0934296964436401,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),True
+27,3,percent,Evanna Lynch,27.0,0.0929975576936375,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),True
+27,3,percent,John Schneider,21.0,0.0937549320589757,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),True
+27,3,percent,Milo Manheim,27.0,0.0928659159755499,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),True
+27,3,percent,Bobby Bones,23.0,0.0936117955571505,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),True
+27,3,percent,Alexis Ren,26.0,0.0932663466072384,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),True
+27,3,percent,Joe Amabile,18.0,0.0935295333611903,0,0,11.0,5.0,6.0,Fan Favorite (Low Judge),True
+27,4,percent,Evanna Lynch,24.0,0.1040411639682909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+27,4,percent,John Schneider,21.0,0.1036337005016787,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),True
+27,4,percent,Milo Manheim,29.0,0.1028244454842368,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),True
+27,4,percent,Mary Lou Retton,26.0,0.1032615645812297,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),True
+27,4,percent,Bobby Bones,20.0,0.1034173631013867,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),True
+27,4,percent,Tinashe,26.0,0.0697766719438383,1,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),True
+27,4,percent,Alexis Ren,25.0,0.1027524628472825,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),True
+27,4,percent,Joe Amabile,15.0,0.1035879585314839,0,1,10.0,3.0,7.0,Fan Favorite (Low Judge),True
+27,5,percent,Evanna Lynch,24.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),True
+27,5,percent,John Schneider,24.0,0.1111111111111111,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),True
+27,5,percent,Mary Lou Retton,25.0,0.1111111111111111,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+27,5,percent,DeMarcus Ware,26.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+27,5,percent,Bobby Bones,21.0,0.1111111111111111,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),True
+27,5,percent,Joe Amabile,17.0,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),True
+27,6,percent,Juan Pablo Di Pace,30.0,0.115016886947314,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),True
+27,6,percent,John Schneider,19.0,0.1162362585167252,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),True
+27,6,percent,Milo Manheim,30.0,0.1152708798555255,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),True
+27,6,percent,Mary Lou Retton,24.0,0.0758002254282407,1,1,6.0,9.0,-3.0,Judge Favorite (Low Fan),True
+27,6,percent,Bobby Bones,22.0,0.1159704407631996,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),True
+27,7,percent,John Schneider,27.0,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+27,7,percent,DeMarcus Ware,26.5,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),True
+27,7,percent,Bobby Bones,26.5,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),True
+27,7,percent,Alexis Ren,27.5,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+27,7,percent,Joe Amabile,23.5,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),True
+27,8,percent,Milo Manheim,27.5,0.1666666666666666,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+27,8,percent,Bobby Bones,22.5,0.1666666666666666,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),True
+27,8,percent,Joe Amabile,23.0,0.1666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),True
+27,9,percent,Bobby Bones,27.0,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),True
+28,1,rank_late,Kate Flannery,15.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+28,1,rank_late,Kel Mitchell,16.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+28,1,rank_late,Lamar Odom,11.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+28,1,rank_late,Sailor Brinkley-Cook,18.0,0.0909090909090909,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+28,1,rank_late,Sean Spicer,12.0,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+28,1,rank_late,Mary Wilson,17.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+28,1,rank_late,Ally Brooke,16.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+28,1,rank_late,Karamo Brown,17.0,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+28,2,rank_late,Kate Flannery,21.0,0.0142606922456164,0,0,2.0,11.0,-9.0,Judge Favorite (Low Fan),False
+28,2,rank_late,James Van Der Beek,20.0,0.0685569767255242,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+28,2,rank_late,Kel Mitchell,20.0,0.0735684514239242,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+28,2,rank_late,Lamar Odom,12.0,0.2046166687000495,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+28,2,rank_late,Sailor Brinkley-Cook,18.0,0.1108729891321985,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+28,2,rank_late,Sean Spicer,16.0,0.1631585692531113,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+28,2,rank_late,Lauren Alaina,19.0,0.1179918297772176,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+28,2,rank_late,Ally Brooke,20.0,0.0483038380366443,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+28,2,rank_late,Hannah Brown,24.0,0.0404326513994008,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+28,3,rank_late,Kel Mitchell,20.0,0.1,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+28,3,rank_late,Lamar Odom,12.0,0.1,0,1,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+28,3,rank_late,Sean Spicer,15.0,0.1,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+28,3,rank_late,Lauren Alaina,20.0,0.1,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+28,3,rank_late,Karamo Brown,16.0,0.1,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+28,3,rank_late,Hannah Brown,21.0,0.1,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+28,4,rank_late,Kate Flannery,26.0,0.1695206290108253,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+28,4,rank_late,Kel Mitchell,32.0,0.0319900680391708,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+28,4,rank_late,Sean Spicer,21.0,0.2231664017907963,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+28,4,rank_late,Lauren Alaina,32.0,0.0127210516929702,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+28,4,rank_late,Hannah Brown,32.0,0.1646770617822097,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+28,5,rank_late,Kate Flannery,24.0,0.1111111111111111,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+28,5,rank_late,Sailor Brinkley-Cook,24.0,0.1111111111111111,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+28,5,rank_late,Sean Spicer,19.0,0.1111111111111111,0,1,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+28,5,rank_late,Lauren Alaina,23.0,0.1111111111111111,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+28,5,rank_late,Karamo Brown,21.0,0.1111111111111111,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+28,5,rank_late,Hannah Brown,25.0,0.1111111111111111,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+28,6,rank_late,Kate Flannery,27.0,0.0264369681924665,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+28,6,rank_late,James Van Der Beek,27.0,0.0515047057474284,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+28,6,rank_late,Sailor Brinkley-Cook,27.0,0.0167339826702792,1,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+28,6,rank_late,Sean Spicer,21.0,0.3427562892286007,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+28,6,rank_late,Karamo Brown,25.0,0.1057913923975261,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+28,6,rank_late,Hannah Brown,24.0,0.1876426968831644,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+28,7,rank_late,Kate Flannery,24.0,0.2469302497135686,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+28,7,rank_late,James Van Der Beek,27.0,0.0735345776667533,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+28,7,rank_late,Sean Spicer,21.0,0.2876258296675411,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+28,7,rank_late,Lauren Alaina,27.0,0.0495421604452545,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+28,7,rank_late,Ally Brooke,27.0,0.0193922361824887,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+28,8,rank_late,James Van Der Beek,31.9998,0.1519920262464908,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+28,8,rank_late,Sean Spicer,20.0,0.3381404289228472,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+28,8,rank_late,Lauren Alaina,24.0,0.2456060736480468,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+28,8,rank_late,Hannah Brown,30.9998,0.0095358014812106,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+28,9,rank_late,Lauren Alaina,35.0,0.1374602362390244,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+28,9,rank_late,Ally Brooke,40.0,0.0148069696882042,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+28,9,rank_late,Hannah Brown,35.5,0.5930774911460497,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+28,10,rank_late,Ally Brooke,29.5,0.0243552016873221,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+28,11,rank_late,Lauren Alaina,28.5,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Anne Heche,18.0,0.0714285714285714,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Jesse Metcalfe,18.0,0.0714285714285714,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Chrishell Stause,13.0,0.0714285714285714,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Charles Oakley,12.0,0.0714285714285714,0,0,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Veron Davis,17.0,0.0714285714285714,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Johnny Weir,18.0,0.0714285714285714,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+29,1,rank_late,AJ McLean,18.0,0.0714285714285714,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Nelly,16.0,0.0714285714285714,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Carole Baskin,11.0,0.0714285714285714,0,1,14.0,1.0,13.0,Fan Favorite (Low Judge),False
+29,1,rank_late,Monica Aldama,19.0,0.0714285714285714,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+29,2,rank_late,Jesse Metcalfe,20.0,0.0357222668242004,0,0,4.0,12.0,-8.0,Judge Favorite (Low Fan),False
+29,2,rank_late,Skai Jackson,15.0,0.1190702581216203,0,0,13.0,3.0,10.0,Fan Favorite (Low Judge),False
+29,2,rank_late,Justina Machado,21.0,0.0343819108113115,0,0,2.0,13.0,-11.0,Judge Favorite (Low Fan),False
+29,2,rank_late,Charles Oakley,15.0,0.0519883126823594,1,1,13.0,9.0,4.0,Fan Favorite (Low Judge),False
+29,2,rank_late,Veron Davis,18.0,0.1246850760592347,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+29,2,rank_late,Nev Schulman,21.0,0.0004780304485702,0,0,2.0,14.0,-12.0,Judge Favorite (Low Fan),False
+29,2,rank_late,AJ McLean,19.0,0.0365753506185307,0,0,5.0,11.0,-6.0,Judge Favorite (Low Fan),False
+29,2,rank_late,Kaitlyn Bristowe,22.0,0.0497886518635435,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+29,2,rank_late,Carole Baskin,16.0,0.0888959917746344,0,0,11.0,4.0,7.0,Fan Favorite (Low Judge),False
+29,2,rank_late,Monica Aldama,16.0,0.1502652929272251,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+29,3,rank_late,Anne Heche,15.0,0.1730990956948523,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+29,3,rank_late,Jesse Metcalfe,20.0,0.1234993844365582,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+29,3,rank_late,Chrishell Stause,22.0,0.0100053746835509,0,0,4.0,10.0,-6.0,Judge Favorite (Low Fan),False
+29,3,rank_late,Skai Jackson,18.0,0.1279997997888309,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+29,3,rank_late,Justina Machado,19.0,0.1188030860525755,0,0,9.0,5.0,4.0,Fan Favorite (Low Judge),False
+29,3,rank_late,Johnny Weir,24.0,0.002257290923656,0,0,1.0,12.0,-11.0,Judge Favorite (Low Fan),False
+29,3,rank_late,Nev Schulman,24.0,0.0066901806431155,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+29,3,rank_late,AJ McLean,21.0,0.0227715862148394,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+29,3,rank_late,Nelly,18.0,0.1670317329743786,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+29,3,rank_late,Kaitlyn Bristowe,23.0,0.0021245051758755,0,0,3.0,13.0,-10.0,Judge Favorite (Low Fan),False
+29,3,rank_late,Carole Baskin,12.0,0.0422568498942359,1,1,13.0,8.0,5.0,Fan Favorite (Low Judge),False
+29,4,rank_late,Jesse Metcalfe,21.0,0.2137952348491369,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+29,4,rank_late,Chrishell Stause,22.0,0.0849166871436503,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+29,4,rank_late,Skai Jackson,28.0,0.0252929159495926,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+29,4,rank_late,Justina Machado,24.0,0.0561186594503973,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+29,4,rank_late,Veron Davis,22.0,0.1234941024337538,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+29,4,rank_late,Nev Schulman,24.0,0.0459147666693343,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+29,4,rank_late,AJ McLean,24.0,0.0414006716737901,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+29,4,rank_late,Nelly,21.0,0.2429738212167232,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+29,4,rank_late,Kaitlyn Bristowe,25.0,0.0044705273274255,0,0,2.0,12.0,-10.0,Judge Favorite (Low Fan),False
+29,4,rank_late,Monica Aldama,24.0,0.0703088154473692,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+29,5,rank_late,Chrishell Stause,19.0,0.2190381396542004,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+29,5,rank_late,Veron Davis,21.0,0.2279719726765888,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+29,5,rank_late,Johnny Weir,29.0,0.037798219382795,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+29,5,rank_late,Nev Schulman,26.0,0.0212795842465119,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+29,5,rank_late,Kaitlyn Bristowe,27.0,0.0081338557486449,0,0,2.0,11.0,-9.0,Judge Favorite (Low Fan),False
+29,5,rank_late,Monica Aldama,26.0,0.0681927754305865,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+29,6,rank_late,Skai Jackson,18.0,0.1996736495621885,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+29,6,rank_late,Justina Machado,27.0,0.036350080889895,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+29,6,rank_late,Johnny Weir,22.0,0.1686252866476182,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+29,6,rank_late,Kaitlyn Bristowe,27.0,0.0279324671034148,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+29,6,rank_late,Monica Aldama,27.0,0.0598973128866906,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+29,7,rank_late,Chrishell Stause,26.0,0.2170326604918354,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+29,7,rank_late,Skai Jackson,27.0,0.0481890621854313,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+29,7,rank_late,Johnny Weir,27.0,0.0652486752104948,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+29,7,rank_late,Nev Schulman,30.0,0.0091740797423609,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+29,7,rank_late,Nelly,27.0,0.057750719488271,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+29,7,rank_late,Kaitlyn Bristowe,24.0,0.2546452145765073,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+29,8,rank_late,Skai Jackson,26.9998,0.2073777493772756,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+29,8,rank_late,Johnny Weir,30.0,0.0429072520224957,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+29,8,rank_late,Nev Schulman,30.0,0.0302292923043149,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+29,8,rank_late,Nelly,24.0,0.4309595328306239,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+29,9,rank_late,Justina Machado,25.9998,0.185360322189434,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+29,9,rank_late,Johnny Weir,30.0,0.0808193294265829,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+29,9,rank_late,Nelly,24.0,0.3726411295939232,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+29,9,rank_late,Kaitlyn Bristowe,30.0,0.0768543269107854,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+29,10,rank_late,Skai Jackson,28.5,0.1666666666666666,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+29,10,rank_late,Johnny Weir,28.5,0.1666666666666666,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+29,10,rank_late,Nelly,28.0,0.1666666666666666,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+29,11,rank_late,Nelly,28.5,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Martin Kove,13.0,0.0666666666666666,0,1,15.0,1.0,14.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Brian Austin Green,24.0,0.0666666666666666,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Melora Hardin,26.0,0.0666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Matt James,24.0,0.0666666666666666,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+30,1,rank_late,"Mike ""The Miz"" Mizanin",24.0,0.0666666666666666,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Iman Shumpert,21.0,0.0666666666666666,0,0,14.0,1.0,13.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Cody Rigsby,24.0,0.0666666666666666,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Melanie C,27.0,0.0666666666666666,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Jimmie Allen,22.0,0.0666666666666666,0,0,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Olivia Jade,25.0,0.0666666666666666,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Christine Chiu,25.0,0.0666666666666666,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+30,1,rank_late,Kenya Moore,26.0,0.0666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+30,2,rank_late,Martin Kove,15.0,0.0241559712679347,1,1,15.0,8.0,7.0,Fan Favorite (Low Judge),False
+30,2,rank_late,Brian Austin Green,23.0,0.0553097848005899,0,0,13.0,6.0,7.0,Fan Favorite (Low Judge),False
+30,2,rank_late,Matt James,22.0,0.2948084900216067,0,0,14.0,1.0,13.0,Fan Favorite (Low Judge),False
+30,2,rank_late,Suni Lee,28.0,0.0002731650716095,0,0,4.0,15.0,-11.0,Judge Favorite (Low Fan),False
+30,2,rank_late,Iman Shumpert,25.0,0.2420399548329256,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+30,2,rank_late,Cody Rigsby,24.0,0.0634590229259098,0,0,10.0,5.0,5.0,Fan Favorite (Low Judge),False
+30,2,rank_late,Melanie C,30.0,0.0044269723416063,0,0,3.0,14.0,-11.0,Judge Favorite (Low Fan),False
+30,2,rank_late,Jimmie Allen,27.0,0.0203245146711507,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+30,2,rank_late,Olivia Jade,27.0,0.0057450930874127,0,0,5.0,13.0,-8.0,Judge Favorite (Low Fan),False
+30,2,rank_late,JoJo Siwa,31.0,0.0083444254417328,0,0,2.0,12.0,-10.0,Judge Favorite (Low Fan),False
+30,2,rank_late,Christine Chiu,24.0,0.0809476884715975,0,0,10.0,4.0,6.0,Fan Favorite (Low Judge),False
+30,2,rank_late,Kenya Moore,24.0,0.027810436697241,0,0,10.0,7.0,3.0,Fan Favorite (Low Judge),False
+30,2,rank_late,Amanda Kloots,32.0,0.0131037635807191,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+30,3,rank_late,Brian Austin Green,19.0,0.3434197808288958,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+30,3,rank_late,Melora Hardin,23.0,0.0344206573044382,0,0,4.0,8.0,-4.0,Judge Favorite (Low Fan),False
+30,3,rank_late,Matt James,20.0,0.076474613080194,0,0,10.0,4.0,6.0,Fan Favorite (Low Judge),False
+30,3,rank_late,"Mike ""The Miz"" Mizanin",22.0,0.0052257114248486,0,0,5.0,12.0,-7.0,Judge Favorite (Low Fan),False
+30,3,rank_late,Iman Shumpert,19.0,0.1557757615769501,0,0,12.0,2.0,10.0,Fan Favorite (Low Judge),False
+30,3,rank_late,Cody Rigsby,18.0,0.1549280095538406,0,0,14.0,3.0,11.0,Fan Favorite (Low Judge),False
+30,3,rank_late,Melanie C,22.0,0.0177127693211246,0,0,5.0,10.0,-5.0,Judge Favorite (Low Fan),False
+30,3,rank_late,Jimmie Allen,20.0,0.0616934815364033,0,0,10.0,6.0,4.0,Fan Favorite (Low Judge),False
+30,3,rank_late,Olivia Jade,24.0,0.0176127072445561,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+30,3,rank_late,JoJo Siwa,24.0,0.0030436233534547,0,0,1.0,13.0,-12.0,Judge Favorite (Low Fan),False
+30,3,rank_late,Christine Chiu,21.0,0.0011390254769881,1,1,7.0,14.0,-7.0,Judge Favorite (Low Fan),False
+30,3,rank_late,Amanda Kloots,24.0,0.0180520240548671,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+30,4,rank_late,Brian Austin Green,26.0,0.0769230769230769,0,1,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+30,4,rank_late,Matt James,28.5,0.0769230769230769,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+30,4,rank_late,"Mike ""The Miz"" Mizanin",32.5,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+30,4,rank_late,Suni Lee,34.0,0.0769230769230769,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+30,4,rank_late,Iman Shumpert,31.5,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+30,4,rank_late,Cody Rigsby,29.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+30,4,rank_late,Melanie C,33.0,0.0769230769230769,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+30,4,rank_late,Jimmie Allen,32.5,0.0769230769230769,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+30,4,rank_late,Kenya Moore,29.5,0.0769230769230769,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+30,4,rank_late,Amanda Kloots,34.0,0.0769230769230769,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+30,5,rank_late,Melora Hardin,36.0,0.0470984745544586,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+30,5,rank_late,"Mike ""The Miz"" Mizanin",32.0,0.1594532465305135,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),False
+30,5,rank_late,Suni Lee,36.0,0.0859537372747739,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+30,5,rank_late,Iman Shumpert,28.0,0.1907098741268681,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+30,5,rank_late,Cody Rigsby,32.0,0.1884477394729859,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+30,5,rank_late,Melanie C,36.0,0.0149840674216059,1,1,3.0,11.0,-8.0,Judge Favorite (Low Fan),False
+30,5,rank_late,Jimmie Allen,34.0,0.1091289304158016,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+30,5,rank_late,JoJo Siwa,40.0,0.018836569255421,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+30,5,rank_late,Kenya Moore,36.0,0.0503983627143417,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+30,5,rank_late,Amanda Kloots,39.0,0.0413368926201689,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+30,6,rank_late,Melora Hardin,34.0,0.0896001915665063,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+30,6,rank_late,"Mike ""The Miz"" Mizanin",34.0,0.5575872391931048,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+30,6,rank_late,Iman Shumpert,40.0,0.0295792927362779,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+30,6,rank_late,Cody Rigsby,36.0,0.1377662738445621,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+30,6,rank_late,Jimmie Allen,38.0,0.0295928753568931,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+30,6,rank_late,JoJo Siwa,40.0,0.0055475707000151,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+30,6,rank_late,Kenya Moore,32.0,0.0316613327573396,1,1,10.0,6.0,4.0,Fan Favorite (Low Judge),False
+30,6,rank_late,Amanda Kloots,38.0,0.0297535048352952,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+30,7,rank_late,Melora Hardin,38.0,0.0400559549270541,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+30,7,rank_late,Suni Lee,34.0,0.1554605146368734,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+30,7,rank_late,Iman Shumpert,34.0,0.3486307752130284,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+30,7,rank_late,Olivia Jade,42.0,0.0817248861065059,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+30,7,rank_late,JoJo Siwa,39.0,0.0219946213291205,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+30,7,rank_late,Amanda Kloots,34.0,0.1215444223627637,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+30,8,rank_late,Iman Shumpert,35.0,0.125,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+30,8,rank_late,Cody Rigsby,38.0,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+30,8,rank_late,Jimmie Allen,32.0,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+30,8,rank_late,Olivia Jade,36.0,0.125,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+30,8,rank_late,JoJo Siwa,41.0,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+30,9,rank_late,Melora Hardin,36.0,0.1666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+30,9,rank_late,Cody Rigsby,35.5,0.1666666666666666,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+30,10,rank_late,Cody Rigsby,38.0,0.25,0,1,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+31,1,rank_late,Jason Lewis,18.0,0.0383860051545962,1,1,14.0,11.0,3.0,Fan Favorite (Low Judge),False
+31,1,rank_late,Cheryl Ladd,21.0,0.0710764951412684,0,0,9.0,6.0,3.0,Fan Favorite (Low Judge),False
+31,1,rank_late,Joseph Baena,23.0,0.0897020450532519,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),False
+31,1,rank_late,Daniel Durant,27.0,0.036832529901886,0,0,5.0,12.0,-7.0,Judge Favorite (Low Fan),False
+31,1,rank_late,Wayne Brady,29.0,0.0135805699807072,0,0,2.0,13.0,-11.0,Judge Favorite (Low Fan),False
+31,1,rank_late,Sam Champion,20.0,0.1071864812161071,0,0,11.0,4.0,7.0,Fan Favorite (Low Judge),False
+31,1,rank_late,Jessie James Decker,20.0,0.1861661755911908,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+31,1,rank_late,Jordin Sparks,26.0,0.043314457376066,0,0,6.0,10.0,-4.0,Judge Favorite (Low Fan),False
+31,1,rank_late,Charli D'Amelio,32.0,0.0506492287377943,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+31,1,rank_late,Teresa Giudice,20.0,0.1280857465310596,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+31,1,rank_late,Vinny Guadagnino,17.0,0.1187162511215846,0,0,15.0,3.0,12.0,Fan Favorite (Low Judge),False
+31,1,rank_late,Shangela,28.0,0.006383327494381,0,0,3.0,14.0,-11.0,Judge Favorite (Low Fan),False
+31,1,rank_late,Gabby Windey,28.0,0.0011076680853675,0,0,3.0,15.0,-12.0,Judge Favorite (Low Fan),False
+31,2,rank_late,Cheryl Ladd,21.0,0.1406165222575308,0,0,14.0,2.0,12.0,Fan Favorite (Low Judge),False
+31,2,rank_late,Joseph Baena,24.0,0.096847157161566,0,0,12.0,4.0,8.0,Fan Favorite (Low Judge),False
+31,2,rank_late,Trevor Donovan,30.0,0.027762337984052,0,0,4.0,11.0,-7.0,Judge Favorite (Low Fan),False
+31,2,rank_late,Daniel Durant,29.0,0.0426168488965705,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+31,2,rank_late,Wayne Brady,32.0,0.0115465105989298,0,0,1.0,13.0,-12.0,Judge Favorite (Low Fan),False
+31,2,rank_late,Sam Champion,26.0,0.0786332046604222,0,0,10.0,6.0,4.0,Fan Favorite (Low Judge),False
+31,2,rank_late,Jessie James Decker,25.0,0.0964682140578571,0,0,11.0,5.0,6.0,Fan Favorite (Low Judge),False
+31,2,rank_late,Jordin Sparks,27.0,0.1236749284880742,0,0,8.0,3.0,5.0,Fan Favorite (Low Judge),False
+31,2,rank_late,Heidi D'Amelio,28.0,0.0350569260758597,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+31,2,rank_late,Charli D'Amelio,32.0,0.0341525419993376,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+31,2,rank_late,Shangela,28.0,0.2267217723386658,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+31,2,rank_late,Gabby Windey,32.0,0.0067074973360845,0,0,1.0,14.0,-13.0,Judge Favorite (Low Fan),False
+31,3,rank_late,Daniel Durant,31.0,0.0181606571955835,0,0,5.0,10.0,-5.0,Judge Favorite (Low Fan),False
+31,3,rank_late,Sam Champion,25.0,0.1290749844691151,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+31,3,rank_late,Jessie James Decker,26.0,0.3092388995545884,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+31,3,rank_late,Heidi D'Amelio,32.0,0.0041562234522996,0,0,4.0,13.0,-9.0,Judge Favorite (Low Fan),False
+31,3,rank_late,Charli D'Amelio,33.0,0.0169951719533326,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+31,3,rank_late,Vinny Guadagnino,23.0,0.1128025162603534,0,0,13.0,4.0,9.0,Fan Favorite (Low Judge),False
+31,3,rank_late,Shangela,30.0,0.025645297798701,0,0,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+31,3,rank_late,Gabby Windey,33.0,0.0631301355387142,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+31,4,rank_late,Joseph Baena,28.0,0.2367920747613087,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+31,4,rank_late,Trevor Donovan,28.0,0.1627491423958577,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+31,4,rank_late,Daniel Durant,29.0,0.1628685453049542,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+31,4,rank_late,Wayne Brady,36.0,0.0141666664804035,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+31,4,rank_late,Sam Champion,25.0,0.0399753244810675,1,1,12.0,8.0,4.0,Fan Favorite (Low Judge),False
+31,4,rank_late,Heidi D'Amelio,34.0,0.0260705036066801,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),False
+31,4,rank_late,Charli D'Amelio,36.0,0.0048599794217687,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+31,4,rank_late,Vinny Guadagnino,29.0,0.0725217333092549,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),False
+31,4,rank_late,Gabby Windey,36.0,0.0018455536783043,0,0,1.0,12.0,-11.0,Judge Favorite (Low Fan),False
+31,5,rank_late,Daniel Durant,33.5,0.1540238858379681,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+31,5,rank_late,Wayne Brady,41.0,0.0051591673199582,0,0,2.0,11.0,-9.0,Judge Favorite (Low Fan),False
+31,5,rank_late,Jordin Sparks,35.5,0.1423781442607994,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+31,5,rank_late,Heidi D'Amelio,39.0,0.0064081491026723,0,0,4.0,9.0,-5.0,Judge Favorite (Low Fan),False
+31,5,rank_late,Charli D'Amelio,42.0,0.0272412982496141,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+31,5,rank_late,Vinny Guadagnino,31.0,0.2097438397403384,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+31,5,rank_late,Shangela,38.5,0.2310655153247326,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+31,5,rank_late,Gabby Windey,41.0,0.0319263759593305,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+31,6,rank_late,Daniel Durant,34.0,0.2107558121133368,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+31,6,rank_late,Heidi D'Amelio,36.0,0.0835299531306957,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+31,6,rank_late,Charli D'Amelio,40.0,0.0116406424711842,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+31,6,rank_late,Vinny Guadagnino,28.0,0.2104733064328001,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+31,6,rank_late,Shangela,36.0,0.015438540874538,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+31,6,rank_late,Gabby Windey,37.0,0.0071727768184716,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),False
+31,7,rank_late,Trevor Donovan,39.0,0.0025745454193692,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+31,7,rank_late,Wayne Brady,38.0,0.0167173622570342,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+31,7,rank_late,Heidi D'Amelio,35.0,0.1668361993089195,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+31,7,rank_late,Vinny Guadagnino,31.5,0.2232840998362881,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+31,8,rank_late,Trevor Donovan,39.0,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+31,8,rank_late,Daniel Durant,39.0,0.125,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+31,8,rank_late,Heidi D'Amelio,35.0,0.125,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+31,8,rank_late,Vinny Guadagnino,29.0,0.125,0,1,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+31,8,rank_late,Gabby Windey,40.0,0.125,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+31,9,rank_late,Trevor Donovan,32.5,0.1666666666666666,0,1,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+31,9,rank_late,Daniel Durant,34.5,0.1666666666666666,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+31,10,rank_late,Wayne Brady,38.0,0.25,0,0,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+31,10,rank_late,Shangela,38.0,0.25,0,1,3.0,1.0,2.0,Fan Favorite (Low Judge),False
+32,1,rank_late,Jamie Lynn Spears,15.0,0.0760935023690755,0,0,9.0,6.0,3.0,Fan Favorite (Low Judge),False
+32,1,rank_late,Alyson Hannigan,13.0,0.0862593406795044,0,0,11.0,4.0,7.0,Fan Favorite (Low Judge),False
+32,1,rank_late,Xochitl Gomez,18.0,0.026930368177781,0,0,5.0,10.0,-5.0,Judge Favorite (Low Fan),False
+32,1,rank_late,Adrian Peterson,18.0,0.0238101390120456,0,0,5.0,11.0,-6.0,Judge Favorite (Low Fan),False
+32,1,rank_late,Tyson Beckford,12.0,0.2315529234769291,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+32,1,rank_late,Jason Mraz,21.0,0.0798893144328806,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+32,1,rank_late,Lele Pons,19.0,0.022815131741985,0,0,4.0,12.0,-8.0,Judge Favorite (Low Fan),False
+32,1,rank_late,Harry Jowsey,12.0,0.1228898654368356,0,0,12.0,3.0,9.0,Fan Favorite (Low Judge),False
+32,1,rank_late,Mauricio Umansky,15.0,0.1417011341414128,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+32,1,rank_late,Charity Lawson,22.0,0.0546562427899768,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+32,1,rank_late,Ariana Madix,21.0,0.0037726234247202,0,0,2.0,14.0,-12.0,Judge Favorite (Low Fan),False
+32,2,rank_late,Jamie Lynn Spears,16.0,0.0157794511010752,1,1,9.0,12.0,-3.0,Judge Favorite (Low Fan),False
+32,2,rank_late,Barry Williams,15.0,0.0860081120445334,0,0,10.0,4.0,6.0,Fan Favorite (Low Judge),False
+32,2,rank_late,Alyson Hannigan,19.0,0.2687254760185075,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+32,2,rank_late,Xochitl Gomez,24.0,0.0423394780971312,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+32,2,rank_late,Adrian Peterson,15.0,0.0840410002950174,0,0,10.0,5.0,5.0,Fan Favorite (Low Judge),False
+32,2,rank_late,Jason Mraz,24.0,0.0535629118336158,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+32,2,rank_late,Lele Pons,21.0,0.0006209878586891,0,0,3.0,13.0,-10.0,Judge Favorite (Low Fan),False
+32,2,rank_late,Harry Jowsey,15.0,0.1020101214706892,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+32,2,rank_late,Mauricio Umansky,12.0,0.1457993815580991,0,0,13.0,2.0,11.0,Fan Favorite (Low Judge),False
+32,2,rank_late,Charity Lawson,21.0,0.0444033137036431,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+32,2,rank_late,Ariana Madix,20.0,0.0349832754354466,0,0,5.0,11.0,-6.0,Judge Favorite (Low Fan),False
+32,3,rank_late,Alyson Hannigan,24.0,0.1533221996754843,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+32,3,rank_late,Xochitl Gomez,32.0,0.0647398202321514,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+32,3,rank_late,Adrian Peterson,22.0,0.1319124602140212,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+32,3,rank_late,Tyson Beckford,20.0,0.0683964451977438,1,1,12.0,8.0,4.0,Fan Favorite (Low Judge),False
+32,3,rank_late,Jason Mraz,34.0,0.0213331484036842,0,0,1.0,11.0,-10.0,Judge Favorite (Low Fan),False
+32,3,rank_late,Harry Jowsey,24.0,0.0949144524033441,0,0,8.0,5.0,3.0,Fan Favorite (Low Judge),False
+32,3,rank_late,Mauricio Umansky,23.0,0.1247374283915024,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+32,3,rank_late,Charity Lawson,32.0,0.0554669379964244,0,0,3.0,10.0,-7.0,Judge Favorite (Low Fan),False
+32,3,rank_late,Ariana Madix,34.0,0.0120395991346825,0,0,1.0,12.0,-11.0,Judge Favorite (Low Fan),False
+32,4,rank_late,Barry Williams,18.0,0.1266904312869154,0,0,10.0,3.0,7.0,Fan Favorite (Low Judge),False
+32,4,rank_late,Alyson Hannigan,18.0,0.1281994635539098,0,0,10.0,2.0,8.0,Fan Favorite (Low Judge),False
+32,4,rank_late,Xochitl Gomez,27.0,0.0212187749183007,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+32,4,rank_late,Adrian Peterson,21.0,0.0022947331700226,1,1,6.0,11.0,-5.0,Judge Favorite (Low Fan),False
+32,4,rank_late,Jason Mraz,24.0,0.0136099709342779,0,0,3.0,10.0,-7.0,Judge Favorite (Low Fan),False
+32,4,rank_late,Lele Pons,22.0,0.394428984862737,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+32,4,rank_late,Mauricio Umansky,19.0,0.0971397936236756,0,0,9.0,4.0,5.0,Fan Favorite (Low Judge),False
+32,4,rank_late,Charity Lawson,24.0,0.0166349285813321,0,0,3.0,9.0,-6.0,Judge Favorite (Low Fan),False
+32,4,rank_late,Ariana Madix,25.0,0.0421711393401959,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+32,5,rank_late,Alyson Hannigan,21.0,0.1805064314588475,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+32,5,rank_late,Xochitl Gomez,28.0,0.0316875921466943,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+32,5,rank_late,Jason Mraz,27.0,0.031954259614826,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+32,5,rank_late,Harry Jowsey,18.0,0.203535236181598,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+32,5,rank_late,Charity Lawson,28.0,0.0189226085755748,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+32,6,rank_late,Barry Williams,32.0,0.1089580389704996,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+32,6,rank_late,Alyson Hannigan,31.0,0.1370675553508024,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+32,6,rank_late,Xochitl Gomez,42.0,0.1025575591049774,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+32,6,rank_late,Jason Mraz,39.0,0.0327853195340596,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+32,6,rank_late,Harry Jowsey,29.0,0.4143342649284398,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+32,6,rank_late,Mauricio Umansky,33.0,0.0244050800498794,1,1,6.0,9.0,-3.0,Judge Favorite (Low Fan),False
+32,6,rank_late,Ariana Madix,41.0,0.0302460415256534,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+32,7,rank_late,Barry Williams,32.5,0.2564915185268553,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+32,7,rank_late,Alyson Hannigan,35.0,0.1129990041910638,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+32,7,rank_late,Xochitl Gomez,37.0,0.0360625594668744,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+32,7,rank_late,Lele Pons,36.5,0.0345474732962598,1,1,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+32,7,rank_late,Harry Jowsey,32.0,0.4249457818545054,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+32,7,rank_late,Ariana Madix,37.0,0.0027893545424696,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+32,8,rank_late,Xochitl Gomez,40.0,0.01167770645302,0,0,2.0,7.0,-5.0,Judge Favorite (Low Fan),False
+32,8,rank_late,Jason Mraz,33.0,0.2124821438742601,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+32,8,rank_late,Harry Jowsey,28.0,0.3391373966366309,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+32,9,rank_late,Alyson Hannigan,32.0,0.4211969262954159,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+32,9,rank_late,Jason Mraz,43.0,0.0158032722662153,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+32,10,rank_late,Alyson Hannigan,25.5,0.2,0,1,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+32,10,rank_late,Jason Mraz,28.5,0.2,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+32,11,rank_late,Alyson Hannigan,26.5,0.2,0,1,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Tori Spelling,17.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Eric Roberts,15.0,0.0769230769230769,0,1,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Reginald VelJohnson,16.0,0.0769230769230769,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Danny Amendola,20.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Ilona Maher,18.0,0.0769230769230769,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Anna Delvey,18.0,0.0769230769230769,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Brooks Nader,18.0,0.0769230769230769,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Phaedra Parks,19.0,0.0769230769230769,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+33,1,rank_late,Jenn Tran,19.0,0.0769230769230769,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Tori Spelling,19.0,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Eric Roberts,15.0,0.0769230769230769,0,1,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Reginald VelJohnson,15.0,0.0769230769230769,0,0,12.0,1.0,11.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Danny Amendola,21.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Ilona Maher,21.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Anna Delvey,17.0,0.0769230769230769,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Brooks Nader,20.0,0.0769230769230769,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Phaedra Parks,21.0,0.0769230769230769,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,2,rank_late,Jenn Tran,19.0,0.0769230769230769,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+33,3,rank_late,Eric Roberts,23.0,0.0909090909090909,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+33,3,rank_late,Reginald VelJohnson,21.0,0.0909090909090909,0,1,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+33,3,rank_late,Dwight Howard ,26.0,0.0909090909090909,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+33,3,rank_late,Danny Amendola,30.0,0.0909090909090909,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+33,3,rank_late,Ilona Maher,28.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+33,3,rank_late,Brooks Nader,30.5,0.0909090909090909,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,3,rank_late,Phaedra Parks,28.0,0.0909090909090909,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+33,4,rank_late,Dwight Howard ,29.0,0.3559901226440879,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+33,4,rank_late,Danny Amendola,36.0,0.0532265555380328,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+33,4,rank_late,Stephen Nedoroscik,33.0,0.0110163667276793,0,0,3.0,8.0,-5.0,Judge Favorite (Low Fan),False
+33,4,rank_late,Brooks Nader,32.0,0.0091609493825747,1,1,4.0,9.0,-5.0,Judge Favorite (Low Fan),False
+33,4,rank_late,Joey Graziadei,36.0,0.0166043873579528,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+33,5,rank_late,Chandler Kinney,27.0,0.0114493235707183,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+33,5,rank_late,Dwight Howard ,24.0,0.2022838750124338,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+33,5,rank_late,Stephen Nedoroscik,24.0,0.3241864611877414,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+33,5,rank_late,Ilona Maher,26.0,0.0699853485567031,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+33,5,rank_late,Joey Graziadei,26.0,0.0416732476352824,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+33,6,rank_late,Chandler Kinney,32.0,0.0281306860563511,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+33,6,rank_late,Stephen Nedoroscik,28.0,0.1596490811707645,0,0,5.0,2.0,3.0,Fan Favorite (Low Judge),False
+33,6,rank_late,Ilona Maher,24.0,0.6110229275716972,0,0,7.0,1.0,6.0,Fan Favorite (Low Judge),False
+33,6,rank_late,Jenn Tran,31.0,0.0266270923458815,1,1,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+33,6,rank_late,Joey Graziadei,32.0,0.0228993603260576,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+33,7,rank_late,Chandler Kinney,30.0,0.0496797774985989,0,0,1.0,6.0,-5.0,Judge Favorite (Low Fan),False
+33,7,rank_late,Danny Amendola,25.5,0.3505294253634128,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,8,rank_late,Danny Amendola,27.0,0.2,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+33,8,rank_late,Stephen Nedoroscik,26.5,0.2,0,1,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,9,rank_late,Danny Amendola,28.0,0.2,0,1,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+33,9,rank_late,Ilona Maher,28.5,0.2,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Corey Feldman,9.0,0.0714285714285714,0,1,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Danielle Fishel,12.0,0.0714285714285714,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Elaine Hendrix,12.0,0.0714285714285714,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Baron Davis,10.0,0.0714285714285714,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Jordan Chiles,10.0,0.0714285714285714,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Andy Richter,9.0,0.0714285714285714,0,0,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Lauren Jauregui,13.0,0.0714285714285714,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Scott Hoying,10.0,0.0714285714285714,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Alix Earle,13.0,0.0714285714285714,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Jen Affleck,12.0,0.0714285714285714,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+34,1,rank_late,Dylan Efron,10.0,0.0714285714285714,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Corey Feldman,15.0,0.0714285714285714,0,1,14.0,1.0,13.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Danielle Fishel,19.0,0.0714285714285714,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Elaine Hendrix,21.0,0.0714285714285714,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Baron Davis,18.0,0.0714285714285714,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Andy Richter,16.0,0.0714285714285714,0,0,13.0,1.0,12.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Hilaria Baldwin,21.0,0.0714285714285714,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Lauren Jauregui,21.0,0.0714285714285714,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Scott Hoying,18.0,0.0714285714285714,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Alix Earle,21.0,0.0714285714285714,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+34,2,rank_late,Dylan Efron,20.0,0.0714285714285714,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+34,3,rank_late,Andy Richter,18.0,0.1915574076964022,0,0,11.0,2.0,9.0,Fan Favorite (Low Judge),False
+34,3,rank_late,Hilaria Baldwin,22.0,0.0534163267825185,0,0,5.0,8.0,-3.0,Judge Favorite (Low Fan),False
+34,3,rank_late,Scott Hoying,22.0,0.0461923234471255,0,0,5.0,9.0,-4.0,Judge Favorite (Low Fan),False
+34,3,rank_late,Alix Earle,23.0,0.0002696187901944,0,0,3.0,12.0,-9.0,Judge Favorite (Low Fan),False
+34,3,rank_late,Jen Affleck,19.0,0.1061887854171476,0,0,10.0,4.0,6.0,Fan Favorite (Low Judge),False
+34,3,rank_late,Dylan Efron,23.0,0.0085681261465188,0,0,3.0,11.0,-8.0,Judge Favorite (Low Fan),False
+34,4,rank_late,Danielle Fishel,21.0,0.1678598405165501,0,0,9.0,2.0,7.0,Fan Favorite (Low Judge),False
+34,4,rank_late,Elaine Hendrix,24.0,0.0325892694159472,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+34,4,rank_late,Jordan Chiles,24.0,0.0106206978936941,0,0,2.0,10.0,-8.0,Judge Favorite (Low Fan),False
+34,4,rank_late,Andy Richter,18.0,0.4230955567874738,0,0,11.0,1.0,10.0,Fan Favorite (Low Judge),False
+34,4,rank_late,Robert Irwin,22.0,0.0751507088637205,0,0,8.0,4.0,4.0,Fan Favorite (Low Judge),False
+34,4,rank_late,Hilaria Baldwin,23.0,0.0083681761942083,1,1,5.0,11.0,-6.0,Judge Favorite (Low Fan),False
+34,4,rank_late,Scott Hoying,21.0,0.1162254493417838,0,0,9.0,3.0,6.0,Fan Favorite (Low Judge),False
+34,4,rank_late,Alix Earle,24.0,0.0348222996365261,0,0,2.0,8.0,-6.0,Judge Favorite (Low Fan),False
+34,4,rank_late,Whitney Leavitt,25.0,0.0567933434861788,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+34,5,rank_late,Danielle Fishel,29.0,0.1,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+34,5,rank_late,Elaine Hendrix,30.0,0.1,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+34,5,rank_late,Jordan Chiles,32.0,0.1,0,0,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+34,5,rank_late,Andy Richter,24.0,0.1,0,1,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+34,5,rank_late,Scott Hoying,30.0,0.1,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+34,5,rank_late,Jen Affleck,29.0,0.1,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+34,5,rank_late,Whitney Leavitt,33.0,0.1,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
+34,6,rank_late,Elaine Hendrix,36.0,0.0519254994472416,0,0,3.0,6.0,-3.0,Judge Favorite (Low Fan),False
+34,6,rank_late,Jordan Chiles,39.0,0.0381799046706088,0,0,1.0,9.0,-8.0,Judge Favorite (Low Fan),False
+34,6,rank_late,Andy Richter,27.0,0.2302457567565629,0,0,10.0,1.0,9.0,Fan Favorite (Low Judge),False
+34,6,rank_late,Robert Irwin,36.0,0.0465261755173245,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+34,6,rank_late,Jen Affleck,32.0,0.1861357648866012,0,0,7.0,2.0,5.0,Fan Favorite (Low Judge),False
+34,6,rank_late,Whitney Leavitt,39.0,0.0269356970461054,0,0,1.0,10.0,-9.0,Judge Favorite (Low Fan),False
+34,6,rank_late,Dylan Efron,32.0,0.1746090390449519,0,0,7.0,3.0,4.0,Fan Favorite (Low Judge),False
+34,7,rank_late,Danielle Fishel,35.0,0.148707383687276,0,0,6.0,3.0,3.0,Fan Favorite (Low Judge),False
+34,7,rank_late,Elaine Hendrix,32.0,0.2077322407307745,0,0,8.0,2.0,6.0,Fan Favorite (Low Judge),False
+34,7,rank_late,Andy Richter,29.0,0.2119024909620329,0,0,9.0,1.0,8.0,Fan Favorite (Low Judge),False
+34,7,rank_late,Robert Irwin,41.0,0.0779314594197016,0,0,3.0,7.0,-4.0,Judge Favorite (Low Fan),False
+34,7,rank_late,Alix Earle,43.0,0.1099242175844552,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+34,7,rank_late,Whitney Leavitt,42.0,0.0016162766786614,0,0,2.0,9.0,-7.0,Judge Favorite (Low Fan),False
+34,8,rank_late,Elaine Hendrix,37.5,0.2226268339865204,0,0,6.0,2.0,4.0,Fan Favorite (Low Judge),False
+34,8,rank_late,Jordan Chiles,39.0,0.0676174544115105,0,0,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+34,8,rank_late,Andy Richter,34.0,0.3126587609751068,0,0,8.0,1.0,7.0,Fan Favorite (Low Judge),False
+34,8,rank_late,Whitney Leavitt,39.5,0.0195452553970949,0,0,1.0,8.0,-7.0,Judge Favorite (Low Fan),False
+34,9,rank_late,Elaine Hendrix,36.0,0.3763540838650299,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+34,9,rank_late,Robert Irwin,42.0,0.001855946738041,0,0,1.0,7.0,-6.0,Judge Favorite (Low Fan),False
+34,9,rank_late,Whitney Leavitt,42.0,0.056815009120034,0,0,1.0,5.0,-4.0,Judge Favorite (Low Fan),False
+34,10,rank_late,Robert Irwin,29.5,0.0989673691437213,0,0,1.0,4.0,-3.0,Judge Favorite (Low Fan),False
+34,10,rank_late,Alix Earle,29.0,0.0585515419370612,0,0,2.0,5.0,-3.0,Judge Favorite (Low Fan),False
+34,10,rank_late,Whitney Leavitt,29.0,0.0343642566369881,1,1,2.0,6.0,-4.0,Judge Favorite (Low Fan),False
+34,10,rank_late,Dylan Efron,27.5,0.3383680592404317,0,0,6.0,1.0,5.0,Fan Favorite (Low Judge),False
+34,11,rank_late,Elaine Hendrix,28.9998,0.2,0,1,5.0,1.0,4.0,Fan Favorite (Low Judge),False
+34,11,rank_late,Dylan Efron,29.3332,0.2,0,0,4.0,1.0,3.0,Fan Favorite (Low Judge),False
